@@ -1,0 +1,220 @@
+/* Gift cards: product page choices and the share / print page. */
+
+/* ---------- Product page ---------- */
+
+.tblr-gift-card-fields fieldset {
+	min-width: 0;
+	margin: 0 0 1em;
+	padding: 0;
+	border: 0;
+}
+
+.tblr-gift-card-fields legend {
+	margin-bottom: 6px;
+	padding: 0;
+	font-weight: 600;
+}
+
+.tblr-gift-card-fields .tblr-gc-choice input {
+	width: auto;
+	flex: none;
+}
+
+.tblr-gift-card-fields .tblr-gc-choices {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 0 12px;
+	padding: 0;
+	border: 0;
+}
+
+.tblr-gift-card-fields .tblr-gc-choices legend {
+	flex: 1 0 100%;
+}
+
+.tblr-gc-choice {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 8px 12px;
+	border: 1px solid #d0d0d0;
+	border-radius: 8px;
+	cursor: pointer;
+	line-height: 1.3;
+}
+
+.tblr-gc-choice input {
+	margin: 0;
+}
+
+.tblr-gc-choice:has(input:checked) {
+	border-color: currentcolor;
+	box-shadow: 0 0 0 1px currentcolor;
+}
+
+.tblr-gc-choice:has(input:focus-visible) {
+	outline: 2px solid currentcolor;
+	outline-offset: 2px;
+}
+
+.tblr-gc-swatch {
+	display: inline-block;
+	width: 28px;
+	height: 18px;
+	border-radius: 4px;
+	background-position: center;
+	background-size: cover;
+	box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+.tblr-gift-card-fields [hidden] {
+	display: none !important;
+}
+
+/* ---------- Share page ---------- */
+
+.tblr-gc-page {
+	margin: 0;
+	background: #f4f4f5;
+	color: #1f2937;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	font-size: 16px;
+	line-height: 1.5;
+}
+
+.tblr-gc {
+	box-sizing: border-box;
+	max-width: 560px;
+	margin: 0 auto;
+	padding: 40px 20px 48px;
+}
+
+.tblr-gc__title {
+	margin: 0 0 8px;
+	font-size: 24px;
+}
+
+.tblr-gc__to {
+	margin: 0 0 14px;
+	font-size: 18px;
+	font-weight: 600;
+	text-align: center;
+}
+
+.tblr-gc-card {
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.tblr-gc__message {
+	margin: 20px 0;
+	padding: 14px 18px;
+	border-left: 4px solid #d4d4d8;
+	background: #fff;
+	border-radius: 0 8px 8px 0;
+	font-size: 17px;
+}
+
+.tblr-gc__message p {
+	margin: 0 0 8px;
+}
+
+.tblr-gc__message p:last-child {
+	margin-bottom: 0;
+}
+
+.tblr-gc__how,
+.tblr-gc__muted {
+	color: #52525b;
+	font-size: 15px;
+}
+
+.tblr-gc__notice {
+	padding: 10px 14px;
+	border-radius: 8px;
+	background: #fef3c7;
+	color: #78350f;
+}
+
+.tblr-gc__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 20px;
+}
+
+.tblr-gc__btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 44px;
+	padding: 0 18px;
+	border: 1px solid #d4d4d8;
+	border-radius: 8px;
+	background: #fff;
+	color: #1f2937;
+	font: inherit;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.tblr-gc__btn--primary {
+	border-color: #1f2937;
+	background: #1f2937;
+	color: #fff;
+}
+
+.tblr-gc__btn:focus-visible {
+	outline: 2px solid #1f2937;
+	outline-offset: 2px;
+}
+
+.tblr-gc__status {
+	min-height: 1.5em;
+	margin: 10px 0 0;
+	color: #166534;
+	font-size: 14px;
+}
+
+.tblr-gc__print-only {
+	display: none;
+}
+
+/* ---------- Print ---------- */
+
+@media print {
+
+	@page {
+		margin: 16mm;
+	}
+
+	.tblr-gc-page {
+		background: #fff;
+	}
+
+	.tblr-gc {
+		padding: 0;
+	}
+
+	.tblr-gc-card {
+		box-shadow: none;
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+	}
+
+	.tblr-gc__actions,
+	.tblr-gc__status {
+		display: none;
+	}
+
+	.tblr-gc__print-only {
+		display: block;
+	}
+
+	.tblr-gc__message {
+		border-left-color: #999;
+	}
+}

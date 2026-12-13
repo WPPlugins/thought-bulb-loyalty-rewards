@@ -1,0 +1,142 @@
+/* Thought Bulb Loyalty & Rewards: storefront. Inherits the theme's fonts and colours. */
+.tblr-box {
+	margin: 0 0 1.5em;
+	padding: 1em 1.25em;
+	border: 1px solid rgba(0, 0, 0, 0.12);
+	border-radius: 6px;
+	background: rgba(0, 0, 0, 0.02);
+}
+
+.tblr-box.is-loading {
+	opacity: 0.6;
+	pointer-events: none;
+}
+
+.tblr-box__title {
+	margin: 0 0 0.5em;
+	font-size: 1.1em;
+}
+
+.tblr-box__section {
+	padding: 0.5em 0;
+	border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.tblr-box__row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5em;
+	margin: 0.25em 0;
+}
+
+.tblr-box__row label {
+	flex: 0 0 100%;
+	margin: 0;
+	font-weight: 600;
+}
+
+.tblr-box__input {
+	flex: 1 1 10em;
+	min-width: 0;
+	max-width: 22em;
+}
+
+.tblr-box__input--points {
+	max-width: 9em;
+}
+
+.tblr-box__applied {
+	flex: 1 1 auto;
+}
+
+.tblr-box__help,
+.tblr-box__hint,
+.tblr-box__earn,
+.tblr-box__login {
+	margin: 0.25em 0;
+}
+
+.tblr-box__hint {
+	font-size: 0.9em;
+	opacity: 0.8;
+}
+
+.tblr-box__link.button-link {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.tblr-notice {
+	margin: 0.25em 0;
+	padding: 0.5em 0.75em;
+	border-left: 3px solid #2271b1;
+	background: rgba(34, 113, 177, 0.07);
+}
+
+.tblr-notice--success {
+	border-color: #00a32a;
+	background: rgba(0, 163, 42, 0.07);
+}
+
+.tblr-notice--error {
+	border-color: #d63638;
+	background: rgba(214, 54, 56, 0.07);
+}
+
+.tblr-earn-message {
+	margin: 0.5em 0 1em;
+}
+
+.tblr-account__balances {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1em;
+	margin: 0 0 1.5em;
+}
+
+.tblr-account__balance {
+	flex: 1 1 12em;
+	padding: 1em;
+	border: 1px solid rgba(0, 0, 0, 0.12);
+	border-radius: 6px;
+}
+
+.tblr-account__balance strong {
+	display: block;
+	font-size: 1.5em;
+}
+
+.tblr-account__copy {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5em;
+}
+
+.tblr-account__copy input {
+	flex: 1 1 16em;
+	min-width: 0;
+}
+
+.tblr-table {
+	width: 100%;
+}
+
+.tblr-gift-card-fields .form-row {
+	margin-bottom: 0.75em;
+}
+
+.tblr-gift-card-fields input,
+.tblr-gift-card-fields textarea {
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.tblr-code {
+	font-family: monospace;
+	letter-spacing: 0.05em;
+}

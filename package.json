@@ -1,0 +1,20 @@
+{
+	"name": "thought-bulb-loyalty-rewards",
+	"version": "1.4.2",
+	"private": true,
+	"description": "Thought Bulb Loyalty & Rewards for WooCommerce by Thought Bulb",
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"build": "wp-scripts build src/admin.js --output-path=build",
+		"start": "wp-scripts start src/admin.js --output-path=build",
+		"lint:js": "wp-scripts lint-js src",
+		"lint:css": "wp-scripts lint-style 'src/**/*.scss'"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^30.0.0",
+		"typescript": "^5.6.3"
+	},
+	"dependencies": {
+		"@wordpress/icons": "^10.0.0"
+	}
+}

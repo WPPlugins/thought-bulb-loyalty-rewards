@@ -1,0 +1,3965 @@
+# Copyright (C) 2026 Thought Bulb
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Thought Bulb Loyalty & Rewards for WooCommerce 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/thought-bulb-loyalty-rewards\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-17T18:50:40+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: thought-bulb-loyalty-rewards\n"
+
+#. Plugin Name of the plugin
+#: thought-bulb-loyalty-rewards.php
+msgid "Thought Bulb Loyalty & Rewards for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: thought-bulb-loyalty-rewards.php
+msgid "https://thoughtbulb.dev/plugins/tb-loyalty-rewards/"
+msgstr ""
+
+#. Description of the plugin
+#: thought-bulb-loyalty-rewards.php
+msgid "A complete loyalty program for WooCommerce: points, referrals, store credit and gift cards, spent at checkout. Already have a program? Import it from Shopify or any loyalty app."
+msgstr ""
+
+#. Author of the plugin
+#: thought-bulb-loyalty-rewards.php
+msgid "Thought Bulb"
+msgstr ""
+
+#. Author URI of the plugin
+#: thought-bulb-loyalty-rewards.php
+msgid "https://thoughtbulb.dev"
+msgstr ""
+
+#: includes/admin/class-admin.php:73
+#: build/admin.js:41
+msgid "Thought Bulb Loyalty & Rewards"
+msgstr ""
+
+#: includes/admin/class-admin.php:74
+msgid "Loyalty & Rewards"
+msgstr ""
+
+#: includes/admin/class-admin.php:85
+msgid "Loading…"
+msgstr ""
+
+#: includes/admin/class-admin.php:166
+#: includes/class-rewards-service.php:399
+#: includes/class-settings.php:39
+msgid "point"
+msgstr ""
+
+#: includes/admin/class-admin.php:166
+#: includes/checkout/class-order-redemptions.php:419
+#: includes/class-rewards-service.php:399
+#: includes/class-settings.php:40
+msgid "points"
+msgstr ""
+
+#: includes/admin/class-admin.php:181
+#: build/admin.js:41
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-admin.php:183
+msgid "Go Pro"
+msgstr ""
+
+#: includes/admin/class-admin.php:193
+msgid "You are not allowed to export rewards data."
+msgstr ""
+
+#: includes/checkout/class-box.php:266
+#: includes/frontend/class-my-account.php:384
+#: includes/frontend/class-my-account.php:444
+msgid "Your session expired. Please try again."
+msgstr ""
+
+#: includes/checkout/class-box.php:293
+#: includes/checkout/class-box.php:309
+msgid "Your session expired. Please reload the page."
+msgstr ""
+
+#: includes/checkout/class-box.php:346
+#: includes/frontend/class-widget.php:133
+#: build/admin.js:6
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/checkout/class-box.php:347
+#: includes/frontend/class-widget.php:134
+msgid "Copied!"
+msgstr ""
+
+#: includes/checkout/class-box.php:434
+msgid "Rendered rewards box."
+msgstr ""
+
+#: includes/checkout/class-box.php:440
+msgid "Points chosen for this order."
+msgstr ""
+
+#: includes/checkout/class-box.php:446
+msgid "Whether store credit is used."
+msgstr ""
+
+#: includes/checkout/class-box.php:452
+msgid "Applied gift cards (masked)."
+msgstr ""
+
+#: includes/checkout/class-coupon-capture.php:145
+#: includes/checkout/class-redemption.php:438
+msgid "This gift card is already applied."
+msgstr ""
+
+#. translators: %s: amount
+#: includes/checkout/class-order-redemptions.php:266
+#, php-format
+msgid "On hold: the customer’s rewards balance was %s short of what was redeemed at checkout. Collect the difference or cancel the order."
+msgstr ""
+
+#. translators: %s: order number
+#: includes/checkout/class-order-redemptions.php:315
+#: includes/earning/class-earning.php:242
+#: build/admin.js:5
+#, php-format,js-format
+msgid "Order #%s"
+msgstr ""
+
+#. translators: 1: balance description, 2: error
+#: includes/checkout/class-order-redemptions.php:328
+#, php-format
+msgid "Rewards: could not update %1$s: %2$s"
+msgstr ""
+
+#: includes/checkout/class-order-redemptions.php:377
+msgid "Rewards returned to the customer:"
+msgstr ""
+
+#: includes/checkout/class-order-redemptions.php:378
+msgid "Rewards used for this order:"
+msgstr ""
+
+#. translators: %s: amount
+#: includes/checkout/class-order-redemptions.php:384
+#, php-format
+msgid "The customer’s balance changed before the order was placed, so %s of the rewards discount could not be taken. The order will be put on hold when it is paid."
+msgstr ""
+
+#. translators: %s: masked gift card code
+#: includes/checkout/class-order-redemptions.php:414
+#, php-format
+msgid "gift card %s"
+msgstr ""
+
+#: includes/checkout/class-order-redemptions.php:417
+msgid "store credit"
+msgstr ""
+
+#: includes/checkout/class-redemption.php:320
+#: includes/frontend/class-my-account.php:453
+msgid "This gift card code is not valid."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:323
+msgid "This gift card has been disabled."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:326
+msgid "This gift card has expired."
+msgstr ""
+
+#. translators: 1: gift card currency code, 2: store currency code
+#: includes/checkout/class-redemption.php:333
+#, php-format
+msgid "This gift card is in %1$s and can’t be used to pay in %2$s."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:338
+msgid "This gift card has no balance left."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:413
+msgid "Unknown action."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:424
+msgid "Gift cards can’t be used in this store."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:427
+#: templates/checkout/rewards-box.php:158
+msgid "Gift cards can’t be used to buy gift cards."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:431
+#: includes/frontend/class-my-account.php:448
+msgid "Please enter a gift card code."
+msgstr ""
+
+#. translators: %d: maximum number of gift cards
+#: includes/checkout/class-redemption.php:442
+#, php-format
+msgid "You can use up to %d gift cards on one order."
+msgstr ""
+
+#. translators: 1: masked gift card code, 2: available balance
+#: includes/checkout/class-redemption.php:455
+#, php-format
+msgid "Gift card %1$s applied (balance %2$s)."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:472
+msgid "Gift card removed."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:482
+msgid "Store credit can’t be used for this order."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:486
+msgid "Please log in to use your store credit."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:489
+msgid "You have no store credit."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:494
+msgid "Your store credit has been applied."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:506
+msgid "Store credit removed."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:517
+msgid "Points can’t be used for this order."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:521
+msgid "Please log in to use your points."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:525
+msgid "Please enter how many points to use."
+msgstr ""
+
+#. translators: %s: points, e.g. "500 points"
+#: includes/checkout/class-redemption.php:530
+#, php-format
+msgid "You need to use at least %s."
+msgstr ""
+
+#. translators: %s: points, e.g. "500 points"
+#: includes/checkout/class-redemption.php:535
+#, php-format
+msgid "You only have %s."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:539
+#: templates/checkout/rewards-box.php:98
+msgid "Points can’t be used on this order."
+msgstr ""
+
+#. translators: %s: points, e.g. "500 points"
+#: includes/checkout/class-redemption.php:545
+#, php-format
+msgid "Up to %s can be used on this order, so that many were applied."
+msgstr ""
+
+#. translators: 1: points, e.g. "500 points", 2: money value
+#: includes/checkout/class-redemption.php:552
+#, php-format
+msgid "%1$s applied (%2$s off)."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:567
+msgid "Points removed."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:667
+msgid "Your points balance changed, so the points were removed from this order."
+msgstr ""
+
+#. translators: %s: points, e.g. "500 points"
+#: includes/checkout/class-redemption.php:681
+#, php-format
+msgid "Rewards: %s"
+msgstr ""
+
+#: includes/checkout/class-redemption.php:695
+msgid "Store credit was removed from this order."
+msgstr ""
+
+#: includes/checkout/class-redemption.php:700
+#: includes/class-privacy.php:174
+#: includes/frontend/class-widget.php:325
+#: templates/myaccount/rewards.php:49
+#: build/admin.js:3
+#: build/admin.js:8
+#: build/admin.js:9
+#: build/admin.js:10
+#: build/admin.js:11
+#: build/admin.js:36
+msgid "Store credit"
+msgstr ""
+
+#: includes/checkout/class-redemption.php:710
+msgid "Gift cards can’t be used to buy gift cards, so they were removed from this order."
+msgstr ""
+
+#. translators: 1: masked gift card code, 2: reason
+#: includes/checkout/class-redemption.php:718
+#, php-format
+msgid "Gift card %1$s was removed: %2$s"
+msgstr ""
+
+#. translators: %s: masked gift card code
+#: includes/checkout/class-redemption.php:724
+#, php-format
+msgid "Gift card %s"
+msgstr ""
+
+#: includes/class-lifecycle.php:387
+msgid "Setup emails are turned off on this site."
+msgstr ""
+
+#: includes/class-lifecycle.php:395
+msgid "Enter a valid email address."
+msgstr ""
+
+#: includes/class-privacy.php:57
+msgid "Gift card recipient name"
+msgstr ""
+
+#: includes/class-privacy.php:58
+msgid "Gift card recipient email"
+msgstr ""
+
+#: includes/class-privacy.php:59
+msgid "Gift card message"
+msgstr ""
+
+#: includes/class-privacy.php:119
+#: includes/class-privacy.php:133
+msgid "Loyalty & rewards"
+msgstr ""
+
+#: includes/class-privacy.php:166
+msgid "Rewards account"
+msgstr ""
+
+#: includes/class-privacy.php:170
+#: includes/import/class-manager.php:523
+#: build/admin.js:8
+msgid "Points balance"
+msgstr ""
+
+#: includes/class-privacy.php:178
+#: includes/import/class-manager.php:526
+#: templates/myaccount/rewards.php:55
+msgid "VIP tier"
+msgstr ""
+
+#: includes/class-privacy.php:182
+#: includes/import/class-manager.php:529
+#: build/admin.js:11
+msgid "Birthday"
+msgstr ""
+
+#: includes/class-privacy.php:186
+#: build/admin.js:11
+msgid "Referral code"
+msgstr ""
+
+#: includes/class-privacy.php:190
+#: build/admin.js:11
+msgid "Referred by"
+msgstr ""
+
+#: includes/class-privacy.php:194
+msgid "Points earned (lifetime)"
+msgstr ""
+
+#: includes/class-privacy.php:202
+msgid "Rewards history"
+msgstr ""
+
+#: includes/class-privacy.php:206
+#: includes/import/class-manager.php:535
+#: templates/myaccount/rewards.php:142
+#: templates/myaccount/rewards.php:150
+#: build/admin.js:3
+msgid "Date"
+msgstr ""
+
+#: includes/class-privacy.php:210
+msgid "Type"
+msgstr ""
+
+#: includes/class-privacy.php:214
+msgid "Amount"
+msgstr ""
+
+#: includes/class-privacy.php:218
+#: includes/import/class-manager.php:537
+msgid "Description"
+msgstr ""
+
+#: includes/class-privacy.php:228
+#: includes/frontend/class-widget.php:333
+#: templates/myaccount/rewards.php:113
+#: build/admin.js:1
+#: build/admin.js:11
+#: build/admin.js:12
+#: build/admin.js:33
+#: build/admin.js:36
+#: build/admin.js:41
+msgid "Gift cards"
+msgstr ""
+
+#: includes/class-privacy.php:234
+msgid "Card ending"
+msgstr ""
+
+#: includes/class-privacy.php:238
+#: includes/import/class-manager.php:1497
+#: templates/myaccount/rewards.php:118
+#: templates/myaccount/rewards.php:128
+#: build/admin.js:3
+#: build/admin.js:10
+#: build/admin.js:12
+#: build/admin.js:13
+msgid "Balance"
+msgstr ""
+
+#: includes/class-privacy.php:242
+#: includes/import/class-manager.php:544
+msgid "Initial value"
+msgstr ""
+
+#: includes/class-privacy.php:246
+#: templates/myaccount/rewards.php:119
+#: templates/myaccount/rewards.php:129
+#: build/admin.js:12
+msgid "Status"
+msgstr ""
+
+#: includes/class-privacy.php:250
+#: build/admin.js:13
+msgid "Bought by"
+msgstr ""
+
+#: includes/class-privacy.php:254
+msgid "Sent to"
+msgstr ""
+
+#: includes/class-privacy.php:258
+#: includes/gift-cards/class-products.php:234
+#: templates/single-product/gift-card-fields.php:31
+#: build/admin.js:13
+msgid "Message"
+msgstr ""
+
+#: includes/class-privacy.php:262
+#: build/admin.js:3
+msgid "Order"
+msgstr ""
+
+#: includes/class-privacy.php:266
+#: templates/myaccount/rewards.php:120
+#: templates/myaccount/rewards.php:130
+#: build/admin.js:12
+#: build/admin.js:13
+msgid "Expires"
+msgstr ""
+
+#: includes/class-privacy.php:320
+msgid "Gift cards were kept (their balance belongs to whoever holds the code) but personal details were removed from them."
+msgstr ""
+
+#: includes/class-privacy.php:337
+msgid "If you join our rewards program we store your points and store credit balance, how you earned and spent them, your VIP tier, your referral code, who referred you and, if you give it to us, your birthday. When you open a friend’s referral link we store a cookie (tblr_ref) with their referral code for up to 30 days so they can be rewarded for your first order. When you buy a gift card for someone we store their name, email address and your message to send them the card. If you moved with us from our previous store, your balance was imported from that store’s rewards app. Gift cards are linked to the email of the person who bought or received them."
+msgstr ""
+
+#: includes/class-privacy.php:339
+msgid "A store manager has subscribed this site to setup emails from Thought Bulb, the maker of the rewards plugin. Their email address, the site name, address, country and language, and which setup steps have been completed are sent to Thought Bulb (thoughtbulb.dev), which sends the emails through Loops (loops.so). No customer data is included."
+msgstr ""
+
+#: includes/class-rewards-service.php:125
+msgid "A valid email is required for a rewards account."
+msgstr ""
+
+#: includes/class-rewards-service.php:146
+msgid "Could not create the rewards account."
+msgstr ""
+
+#: includes/class-rewards-service.php:191
+#: includes/class-rewards-service.php:561
+#: includes/rest/class-customers-controller.php:198
+#: includes/rest/class-customers-controller.php:225
+#: includes/rest/class-customers-controller.php:243
+msgid "Rewards account not found."
+msgstr ""
+
+#: includes/class-rewards-service.php:290
+#: includes/rest/class-gift-cards-controller.php:223
+msgid "Gift card not found."
+msgstr ""
+
+#: includes/class-rewards-service.php:296
+msgid "The gift card balance is too low."
+msgstr ""
+
+#. translators: %s: number of points
+#: includes/class-rewards-service.php:402
+#: build/admin.js:2
+#, php-format,js-format
+msgid "%s point"
+msgid_plural "%s points"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of points, 2: the store's name for points (e.g. "stars")
+#: includes/class-rewards-service.php:406
+#, php-format
+msgctxt "points amount and label"
+msgid "%1$s %2$s"
+msgstr ""
+
+#: includes/class-rewards-service.php:626
+msgid "Gift card codes must be 6–64 letters or numbers."
+msgstr ""
+
+#: includes/class-rewards-service.php:628
+msgid "A gift card with this code already exists."
+msgstr ""
+
+#: includes/class-rewards-service.php:657
+msgid "Could not save the gift card."
+msgstr ""
+
+#: includes/class-settings.php:69
+#: includes/frontend/class-my-account.php:123
+#: includes/frontend/class-my-account.php:128
+#: includes/frontend/class-my-account.php:139
+#: includes/frontend/class-widget.php:362
+#: templates/checkout/rewards-box.php:34
+msgid "Rewards"
+msgstr ""
+
+#. translators: %s: points, e.g. "120 points"
+#: includes/earning/class-earning.php:261
+#, php-format
+msgid "Rewards: the customer earned %s."
+msgstr ""
+
+#. translators: %s: order number
+#: includes/earning/class-earning.php:297
+#: includes/frontend/class-my-account.php:221
+#, php-format
+msgid "Order #%s refunded or cancelled"
+msgstr ""
+
+#. translators: %s: points, e.g. "120 points"
+#: includes/earning/class-earning.php:308
+#, php-format
+msgid "Rewards: %s earned with this order were taken back."
+msgstr ""
+
+#: includes/earning/class-earning.php:383
+#: includes/frontend/class-my-account.php:224
+msgid "Welcome bonus"
+msgstr ""
+
+#. translators: %s: product name
+#: includes/earning/class-earning.php:461
+#, php-format
+msgid "Review of %s"
+msgstr ""
+
+#: includes/earning/class-earning.php:510
+msgid "Happy birthday!"
+msgstr ""
+
+#. translators: %s: points, e.g. "120 points"
+#: includes/earning/class-earning.php:577
+#, php-format
+msgid "Earn %s with this purchase."
+msgstr ""
+
+#. translators: 1: smallest number of points, 2: points, e.g. "120 points"
+#: includes/earning/class-earning.php:583
+#, php-format
+msgid "Earn %1$s–%2$s with this purchase."
+msgstr ""
+
+#. translators: %s: points, e.g. "120 points"
+#: includes/earning/class-earning.php:647
+#, php-format
+msgid "You earned %s with this order."
+msgstr ""
+
+#. translators: %s: points, e.g. "120 points"
+#: includes/earning/class-earning.php:657
+#, php-format
+msgid "You’ll earn %s when this order is complete."
+msgstr ""
+
+#: includes/earning/class-email-points-earned.php:54
+#: build/admin.js:8
+msgid "Points earned"
+msgstr ""
+
+#: includes/earning/class-email-points-earned.php:55
+msgid "Tells customers how many reward points they earned and their new balance (purchases, reviews, birthdays, referrals, sign-up)."
+msgstr ""
+
+#: includes/earning/class-email-points-earned.php:82
+msgid "You earned {points} at {site_title}"
+msgstr ""
+
+#: includes/earning/class-email-points-earned.php:91
+msgid "You earned {points}"
+msgstr ""
+
+#: includes/earning/class-email-points-earned.php:100
+msgid "Use your points at checkout on your next order."
+msgstr ""
+
+#. translators: %s: reason
+#: includes/earning/class-referrals.php:188
+#, php-format
+msgid "Referral not rewarded: %s"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/earning/class-referrals.php:215
+#, php-format
+msgid "Referred a friend (order #%s)"
+msgstr ""
+
+#: includes/earning/class-referrals.php:216
+msgid "Referred by a friend"
+msgstr ""
+
+#. translators: 1: referrer email, 2: points for the referrer, 3: points for the customer
+#: includes/earning/class-referrals.php:234
+#, php-format
+msgid "Referral by %1$s rewarded: %2$s to the referrer, %3$s to this customer."
+msgstr ""
+
+#: includes/earning/class-referrals.php:267
+msgid "the referral code no longer exists."
+msgstr ""
+
+#: includes/earning/class-referrals.php:275
+#: includes/earning/class-referrals.php:308
+msgid "customers can’t refer themselves."
+msgstr ""
+
+#: includes/earning/class-referrals.php:292
+msgid "the customer had ordered before."
+msgstr ""
+
+#: includes/earning/class-referrals.php:312
+msgid "the customer was already referred."
+msgstr ""
+
+#. translators: %s: order number
+#: includes/earning/class-referrals.php:348
+#, php-format
+msgid "Referral order #%s cancelled or refunded"
+msgstr ""
+
+#: includes/earning/class-referrals.php:355
+msgid "Referral points taken back because the order was cancelled or refunded."
+msgstr ""
+
+#: includes/earning/class-social.php:266
+msgid "This action is not available."
+msgstr ""
+
+#: includes/earning/class-social.php:271
+#: includes/frontend/class-my-account.php:368
+#: includes/frontend/class-my-account.php:393
+#: includes/frontend/class-widget.php:702
+msgid "Your rewards account could not be loaded."
+msgstr ""
+
+#. translators: %s: social network name, e.g. Instagram
+#: includes/earning/class-social.php:287
+#: includes/earning/class-social.php:380
+#, php-format
+msgid "Followed us on %s"
+msgstr ""
+
+#. translators: %s: social network name, e.g. Facebook
+#: includes/earning/class-social.php:313
+#: includes/earning/class-social.php:384
+#, php-format
+msgid "Shared our store on %s"
+msgstr ""
+
+#: includes/earning/class-social.php:343
+msgid "Too many requests. Please wait a few minutes and try again."
+msgstr ""
+
+#: includes/earning/class-social.php:387
+#: build/admin.js:2
+msgid "Social media bonus"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/frontend/class-my-account.php:165
+#, php-format
+msgid "for order #%s"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/frontend/class-my-account.php:165
+msgid "for your purchase"
+msgstr ""
+
+#: includes/frontend/class-my-account.php:167
+msgid "for joining"
+msgstr ""
+
+#: includes/frontend/class-my-account.php:169
+msgid "for your review"
+msgstr ""
+
+#: includes/frontend/class-my-account.php:171
+msgid "for your birthday"
+msgstr ""
+
+#: includes/frontend/class-my-account.php:173
+msgid "for a referral"
+msgstr ""
+
+#: includes/frontend/class-my-account.php:175
+msgid "for following or sharing us"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/frontend/class-my-account.php:178
+#, php-format
+msgid "as cashback on order #%s"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/frontend/class-my-account.php:178
+msgid "as cashback"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/frontend/class-my-account.php:205
+#, php-format
+msgid "Earned on order #%s"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/frontend/class-my-account.php:205
+msgid "Earned on a purchase"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/frontend/class-my-account.php:209
+#, php-format
+msgid "Cashback on order #%s"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/frontend/class-my-account.php:209
+msgid "Cashback"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/frontend/class-my-account.php:213
+#, php-format
+msgid "Used on order #%s"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/frontend/class-my-account.php:213
+#: build/admin.js:2
+msgid "Used at checkout"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/frontend/class-my-account.php:217
+#, php-format
+msgid "Returned from order #%s"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/frontend/class-my-account.php:217
+msgid "Returned from an order"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/frontend/class-my-account.php:221
+msgid "Order refunded or cancelled"
+msgstr ""
+
+#: includes/frontend/class-my-account.php:227
+msgid "Product review"
+msgstr ""
+
+#: includes/frontend/class-my-account.php:230
+#: build/admin.js:2
+msgid "Birthday bonus"
+msgstr ""
+
+#: includes/frontend/class-my-account.php:233
+msgid "Referral"
+msgstr ""
+
+#: includes/frontend/class-my-account.php:239
+msgid "Balance from our previous store"
+msgstr ""
+
+#: includes/frontend/class-my-account.php:242
+#: includes/gift-cards/class-issuer.php:397
+#: build/admin.js:11
+msgid "Expired"
+msgstr ""
+
+#: includes/frontend/class-my-account.php:245
+msgid "VIP tier reward"
+msgstr ""
+
+#: includes/frontend/class-my-account.php:248
+msgid "Adjusted by the store"
+msgstr ""
+
+#. translators: 1: points, e.g. "1 point", 2: amount, e.g. "$1.00"
+#: includes/frontend/class-my-account.php:307
+#: includes/frontend/class-my-account.php:313
+#: includes/frontend/class-widget.php:216
+#: includes/frontend/class-widget.php:218
+#, php-format
+msgid "%1$s for every %2$s you spend"
+msgstr ""
+
+#. translators: %s: points
+#: includes/frontend/class-my-account.php:320
+#: includes/frontend/class-widget.php:237
+#, php-format
+msgid "%s for reviewing a product you bought"
+msgstr ""
+
+#. translators: %s: points
+#: includes/frontend/class-my-account.php:324
+#: includes/frontend/class-widget.php:247
+#, php-format
+msgid "%s on your birthday"
+msgstr ""
+
+#: includes/frontend/class-my-account.php:363
+msgid "This page is not available."
+msgstr ""
+
+#: includes/frontend/class-my-account.php:395
+msgid "Your birthday is already saved. Please contact us to change it."
+msgstr ""
+
+#: includes/frontend/class-my-account.php:397
+msgid "Please enter a valid date of birth."
+msgstr ""
+
+#: includes/frontend/class-my-account.php:400
+msgid "Thanks! Your birthday has been saved."
+msgstr ""
+
+#. translators: %s: login URL
+#: includes/frontend/class-my-account.php:421
+#, php-format
+msgid "<a href=\"%s\">Log in or create an account</a> to see your points and rewards."
+msgstr ""
+
+#: includes/frontend/class-rate-limiter.php:106
+msgid "Too many invalid gift card codes. Please wait a few minutes and try again."
+msgstr ""
+
+#: includes/frontend/class-widget.php:135
+#: templates/myaccount/rewards.php:86
+#: templates/widget/panel.php:173
+msgid "Copy link"
+msgstr ""
+
+#: includes/frontend/class-widget.php:136
+msgid "Done"
+msgstr ""
+
+#: includes/frontend/class-widget.php:137
+msgid "Done today"
+msgstr ""
+
+#: includes/frontend/class-widget.php:138
+msgid "Done this week"
+msgstr ""
+
+#: includes/frontend/class-widget.php:139
+msgid "Done this month"
+msgstr ""
+
+#: includes/frontend/class-widget.php:140
+msgid "Join now or sign in to collect points for this."
+msgstr ""
+
+#. translators: %s: points, e.g. "10 points"
+#: includes/frontend/class-widget.php:142
+#, php-format
+msgid "You earned %s. Thanks!"
+msgstr ""
+
+#: includes/frontend/class-widget.php:143
+msgid "You already collected these points."
+msgstr ""
+
+#: includes/frontend/class-widget.php:144
+msgid "You reached the limit for this action. Try again later."
+msgstr ""
+
+#. translators: 1: shares used, 2: shares allowed
+#: includes/frontend/class-widget.php:146
+#, php-format
+msgid "%1$s/%2$s today"
+msgstr ""
+
+#. translators: 1: shares used, 2: shares allowed
+#: includes/frontend/class-widget.php:148
+#, php-format
+msgid "%1$s/%2$s this week"
+msgstr ""
+
+#. translators: 1: shares used, 2: shares allowed
+#: includes/frontend/class-widget.php:150
+#, php-format
+msgid "%1$s/%2$s this month"
+msgstr ""
+
+#. translators: 1: shares used, 2: shares allowed
+#: includes/frontend/class-widget.php:152
+#, php-format
+msgid "%1$s/%2$s"
+msgstr ""
+
+#: includes/frontend/class-widget.php:153
+#: templates/widget/panel.php:185
+#: templates/widget/panel.php:200
+msgid "Your tier"
+msgstr ""
+
+#: includes/frontend/class-widget.php:213
+msgid "Place an order"
+msgstr ""
+
+#: includes/frontend/class-widget.php:226
+msgid "Create an account"
+msgstr ""
+
+#: includes/frontend/class-widget.php:235
+msgid "Write a review"
+msgstr ""
+
+#: includes/frontend/class-widget.php:245
+msgid "Birthday reward"
+msgstr ""
+
+#: includes/frontend/class-widget.php:250
+msgid "Add your birthday"
+msgstr ""
+
+#. translators: %s: social network name, e.g. Instagram
+#: includes/frontend/class-widget.php:259
+#: build/admin.js:24
+#, php-format,js-format
+msgid "Follow us on %s"
+msgstr ""
+
+#: includes/frontend/class-widget.php:265
+#: build/admin.js:24
+msgid "Follow"
+msgstr ""
+
+#. translators: %s: social network name, e.g. Facebook
+#: includes/frontend/class-widget.php:274
+#, php-format
+msgid "Share on %s"
+msgstr ""
+
+#: includes/frontend/class-widget.php:283
+#: build/admin.js:20
+msgid "Share"
+msgstr ""
+
+#: includes/frontend/class-widget.php:297
+#: templates/myaccount/rewards.php:71
+#: templates/widget/panel.php:153
+msgid "Refer a friend"
+msgstr ""
+
+#. translators: %s: points
+#: includes/frontend/class-widget.php:299
+#, php-format
+msgid "%s for each friend who places their first order"
+msgstr ""
+
+#: includes/frontend/class-widget.php:308
+msgid "Order discount at checkout"
+msgstr ""
+
+#. translators: 1: "Order discount at checkout", 2: points, e.g. "500 points"
+#: includes/frontend/class-widget.php:311
+#, php-format
+msgid "%1$s. Minimum %2$s."
+msgstr ""
+
+#. translators: 1: points, e.g. "100 points", 2: money, e.g. $1.00
+#: includes/frontend/class-widget.php:317
+#, php-format
+msgid "%1$s = %2$s off"
+msgstr ""
+
+#: includes/frontend/class-widget.php:326
+msgid "Pay for orders with your store credit at checkout"
+msgstr ""
+
+#: includes/frontend/class-widget.php:334
+msgid "Enter a gift card code in the cart or at checkout"
+msgstr ""
+
+#: includes/frontend/class-widget.php:344
+#: templates/widget/panel.php:27
+msgid "Join our rewards program and earn points every time you shop."
+msgstr ""
+
+#: includes/frontend/class-widget.php:346
+msgid "Sign up to collect cashback on your orders and spend it at checkout."
+msgstr ""
+
+#: includes/frontend/class-widget.php:348
+msgid "Sign up to collect store credit and spend it at checkout."
+msgstr ""
+
+#: includes/frontend/class-widget.php:355
+#: templates/myaccount/rewards.php:62
+#: templates/widget/panel.php:79
+#: build/admin.js:23
+#: build/admin.js:24
+msgid "Ways to earn"
+msgstr ""
+
+#: includes/frontend/class-widget.php:355
+#: build/admin.js:23
+#: build/admin.js:24
+msgid "Your rewards"
+msgstr ""
+
+#: includes/frontend/class-widget.php:358
+#: templates/myaccount/rewards.php:35
+#: templates/widget/panel.php:29
+#: build/admin.js:3
+#: build/admin.js:9
+#: build/admin.js:10
+#: build/admin.js:11
+#: build/admin.js:19
+#: build/admin.js:20
+#: build/admin.js:36
+msgid "Points"
+msgstr ""
+
+#: includes/frontend/class-widget.php:360
+msgid "Cashback rewards"
+msgstr ""
+
+#: includes/frontend/class-widget.php:371
+#: templates/widget/panel.php:28
+#: build/admin.js:24
+msgid "Your points"
+msgstr ""
+
+#: includes/frontend/class-widget.php:371
+#: build/admin.js:24
+msgid "Your store credit"
+msgstr ""
+
+#. translators: %s: points, e.g. "25 points"
+#: includes/frontend/class-widget.php:406
+#, php-format
+msgid "%s, once a day"
+msgstr ""
+
+#. translators: %s: points, e.g. "25 points"
+#: includes/frontend/class-widget.php:409
+#, php-format
+msgid "%s, once a week"
+msgstr ""
+
+#. translators: %s: points, e.g. "25 points"
+#: includes/frontend/class-widget.php:412
+#, php-format
+msgid "%s, once a month"
+msgstr ""
+
+#. translators: %s: points, e.g. "25 points"
+#: includes/frontend/class-widget.php:415
+#, php-format
+msgid "%s, once"
+msgstr ""
+
+#. translators: 1: points, e.g. "25 points", 2: number of times
+#: includes/frontend/class-widget.php:421
+#, php-format
+msgid "%1$s each time, up to %2$s time a day"
+msgid_plural "%1$s each time, up to %2$s times a day"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: points, e.g. "25 points", 2: number of times
+#: includes/frontend/class-widget.php:424
+#, php-format
+msgid "%1$s each time, up to %2$s time a week"
+msgid_plural "%1$s each time, up to %2$s times a week"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: points, e.g. "25 points", 2: number of times
+#: includes/frontend/class-widget.php:427
+#, php-format
+msgid "%1$s each time, up to %2$s time a month"
+msgid_plural "%1$s each time, up to %2$s times a month"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: points, e.g. "25 points", 2: number of times
+#: includes/frontend/class-widget.php:430
+#, php-format
+msgid "%1$s each time, up to %2$s time"
+msgid_plural "%1$s each time, up to %2$s times"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: amount
+#: includes/frontend/class-widget.php:460
+#: templates/myaccount/rewards.php:41
+#, php-format
+msgid "Worth %s at checkout"
+msgstr ""
+
+#. translators: 1: points still needed, e.g. "40 points", 2: amount, e.g. $1.00
+#: includes/frontend/class-widget.php:466
+#, php-format
+msgid "%1$s more to unlock %2$s off"
+msgstr ""
+
+#: includes/frontend/class-widget.php:472
+msgid "You have enough points for a reward. Use them at checkout."
+msgstr ""
+
+#. translators: %s: amount
+#: includes/frontend/class-widget.php:482
+#: templates/myaccount/rewards.php:160
+#, php-format
+msgid "%s store credit"
+msgstr ""
+
+#: includes/frontend/class-widget.php:689
+msgid "Please sign in to see your rewards."
+msgstr ""
+
+#: includes/gift-cards/class-email-gift-card.php:36
+msgid "Gift card received"
+msgstr ""
+
+#: includes/gift-cards/class-email-gift-card.php:37
+msgid "Sent to the recipient of a gift card bought in your store, with the code and the buyer’s message. Cards with a delivery date are sent on that date."
+msgstr ""
+
+#: includes/gift-cards/class-email-gift-card.php:55
+msgid "{sender} sent you a {amount} gift card for {site_title}"
+msgstr ""
+
+#: includes/gift-cards/class-email-gift-card.php:64
+msgid "You’ve received a gift card"
+msgstr ""
+
+#: includes/gift-cards/class-email-gift-card.php:73
+msgid "Enter the code at checkout to use it. Any balance left stays on the card for next time."
+msgstr ""
+
+#. translators: %s: error
+#: includes/gift-cards/class-issuer.php:141
+#, php-format
+msgid "Gift card could not be issued: %s"
+msgstr ""
+
+#. translators: %s: list of gift cards
+#: includes/gift-cards/class-issuer.php:180
+#, php-format
+msgid "Gift cards issued: %s"
+msgstr ""
+
+#. translators: 1: masked code, 2: balance
+#: includes/gift-cards/class-issuer.php:213
+#, php-format
+msgid "Gift card %1$s was already used (balance %2$s), so it stays active."
+msgstr ""
+
+#. translators: %s: order number
+#: includes/gift-cards/class-issuer.php:226
+#, php-format
+msgid "Order #%s cancelled or refunded"
+msgstr ""
+
+#. translators: %s: masked code
+#: includes/gift-cards/class-issuer.php:234
+#, php-format
+msgid "Gift card %s disabled."
+msgstr ""
+
+#: includes/gift-cards/class-issuer.php:310
+msgid "Your gift card will be issued once payment is received."
+msgstr ""
+
+#. translators: %s: date
+#: includes/gift-cards/class-issuer.php:324
+#, php-format
+msgid "(emailed on %s)"
+msgstr ""
+
+#: includes/gift-cards/class-issuer.php:332
+#: includes/gift-cards/class-issuer.php:338
+msgid "Gift card codes:"
+msgstr ""
+
+#: includes/gift-cards/class-issuer.php:358
+msgid "Gift card: issued when the order is paid."
+msgstr ""
+
+#: includes/gift-cards/class-issuer.php:361
+msgid "Gift cards:"
+msgstr ""
+
+#: includes/gift-cards/class-issuer.php:395
+#: build/admin.js:11
+msgid "Active"
+msgstr ""
+
+#: includes/gift-cards/class-issuer.php:396
+#: build/admin.js:11
+msgid "Disabled"
+msgstr ""
+
+#: includes/gift-cards/class-issuer.php:398
+#: build/admin.js:11
+msgid "Used up"
+msgstr ""
+
+#: includes/gift-cards/class-products.php:97
+#: includes/import/class-manager.php:1744
+#: build/admin.js:3
+msgid "Gift card"
+msgstr ""
+
+#: includes/gift-cards/class-products.php:98
+msgid "Sell this product as a gift card: the price is the card value, and a code is emailed to the recipient once the order is paid."
+msgstr ""
+
+#: includes/gift-cards/class-products.php:165
+msgid "Please enter a valid email address for the gift card recipient."
+msgstr ""
+
+#: includes/gift-cards/class-products.php:171
+msgid "Please choose a delivery date between today and one year from now."
+msgstr ""
+
+#: includes/gift-cards/class-products.php:232
+#: templates/single-product/gift-card-fields.php:23
+msgid "Recipient name"
+msgstr ""
+
+#: includes/gift-cards/class-products.php:233
+#: templates/single-product/gift-card-fields.php:27
+msgid "Recipient email"
+msgstr ""
+
+#: includes/gift-cards/class-products.php:235
+#: templates/single-product/gift-card-fields.php:35
+msgid "Delivery date"
+msgstr ""
+
+#: includes/import/class-abstract-source.php:93
+msgid "If the customer already has a balance here"
+msgstr ""
+
+#: includes/import/class-abstract-source.php:96
+msgid "Replace it with the imported balance (safe to re-run)"
+msgstr ""
+
+#: includes/import/class-abstract-source.php:97
+msgid "Add the imported balance on top"
+msgstr ""
+
+#: includes/import/class-abstract-source.php:110
+#: build/admin.js:1
+msgid "Points conversion rate"
+msgstr ""
+
+#: includes/import/class-abstract-source.php:112
+msgid "Multiply imported points by this number. Keep 1 if your new program values points the same way (e.g. 100 points = $1 off in both)."
+msgstr ""
+
+#: includes/import/class-csv-source.php:36
+msgid "CSV file (any app)"
+msgstr ""
+
+#: includes/import/class-csv-source.php:45
+msgid "Upload any CSV of customer balances or gift cards and choose which column is which. Use this for apps without a preset (BON, Growave, Joy, Stamped…) or your own spreadsheet."
+msgstr ""
+
+#: includes/import/class-csv-source.php:74
+msgid "This file contains"
+msgstr ""
+
+#: includes/import/class-csv-source.php:77
+msgid "One row per customer (points / store credit balance, VIP tier)"
+msgstr ""
+
+#: includes/import/class-csv-source.php:78
+msgid "One row per gift card"
+msgstr ""
+
+#: includes/import/class-csv-source.php:83
+msgid "Customer IDs in this file come from"
+msgstr ""
+
+#: includes/import/class-csv-source.php:86
+msgid "Shopify"
+msgstr ""
+
+#: includes/import/class-csv-source.php:87
+msgid "This WooCommerce store"
+msgstr ""
+
+#: includes/import/class-csv-source.php:88
+msgid "Somewhere else (match by email only)"
+msgstr ""
+
+#: includes/import/class-csv-source.php:166
+msgid "Skip gift cards that are used up, disabled or expired"
+msgstr ""
+
+#: includes/import/class-manager.php:218
+msgid "Available in TB Loyalty & Rewards Pro."
+msgstr ""
+
+#: includes/import/class-manager.php:282
+#: includes/import/class-manager.php:305
+#: includes/rest/class-admin-controller.php:269
+msgid "No file uploaded."
+msgstr ""
+
+#: includes/import/class-manager.php:286
+msgid "Please upload a .csv or .xlsx file. Macro-enabled and old-style Excel files (.xlsm, .xlsb, .xls) can’t be imported: save the file as .xlsx or CSV first."
+msgstr ""
+
+#: includes/import/class-manager.php:289
+msgid "Please upload a .csv or .xlsx file."
+msgstr ""
+
+#: includes/import/class-manager.php:292
+#: includes/import/class-xlsx-reader.php:113
+msgid "This server can’t read Excel files (the PHP Zip and XMLReader extensions are needed). Open the file in Excel or Google Sheets and save the data sheet as CSV."
+msgstr ""
+
+#. translators: %s: size limit, e.g. "50 MB"
+#: includes/import/class-manager.php:302
+#, php-format
+msgid "The file is larger than %s. Split it into smaller files."
+msgstr ""
+
+#: includes/import/class-manager.php:336
+msgid "Could not save the uploaded file."
+msgstr ""
+
+#: includes/import/class-manager.php:340
+msgid "This file is not a valid Excel .xlsx workbook."
+msgstr ""
+
+#: includes/import/class-manager.php:412
+msgid "Could not read the file."
+msgstr ""
+
+#: includes/import/class-manager.php:420
+msgid "The file has no header row."
+msgstr ""
+
+#: includes/import/class-manager.php:516
+msgid "Customer email"
+msgstr ""
+
+#: includes/import/class-manager.php:517
+msgid "Customer ID"
+msgstr ""
+
+#: includes/import/class-manager.php:521
+msgid "First name"
+msgstr ""
+
+#: includes/import/class-manager.php:522
+msgid "Last name"
+msgstr ""
+
+#: includes/import/class-manager.php:524
+msgid "Lifetime points earned"
+msgstr ""
+
+#: includes/import/class-manager.php:525
+msgid "Store credit balance"
+msgstr ""
+
+#: includes/import/class-manager.php:527
+msgid "Referral code / URL"
+msgstr ""
+
+#: includes/import/class-manager.php:528
+msgid "Referred by (email)"
+msgstr ""
+
+#: includes/import/class-manager.php:530
+msgid "Program status (member / excluded)"
+msgstr ""
+
+#: includes/import/class-manager.php:533
+msgid "Type (points / credit)"
+msgstr ""
+
+#: includes/import/class-manager.php:534
+msgid "Amount (+ earned, − spent)"
+msgstr ""
+
+#: includes/import/class-manager.php:536
+msgid "Transaction ID"
+msgstr ""
+
+#: includes/import/class-manager.php:538
+#: includes/import/class-manager.php:547
+msgid "Expires on"
+msgstr ""
+
+#: includes/import/class-manager.php:541
+msgid "Full gift card code"
+msgstr ""
+
+#: includes/import/class-manager.php:542
+msgid "Last characters of code"
+msgstr ""
+
+#: includes/import/class-manager.php:543
+msgid "Gift card ID"
+msgstr ""
+
+#: includes/import/class-manager.php:545
+msgid "Current balance"
+msgstr ""
+
+#: includes/import/class-manager.php:546
+msgid "Currency"
+msgstr ""
+
+#: includes/import/class-manager.php:548
+msgid "Enabled / status"
+msgstr ""
+
+#: includes/import/class-manager.php:549
+msgid "Recipient / customer email"
+msgstr ""
+
+#: includes/import/class-manager.php:550
+msgid "Purchaser email"
+msgstr ""
+
+#: includes/import/class-manager.php:551
+msgid "Note / message"
+msgstr ""
+
+#: includes/import/class-manager.php:552
+msgid "Issued on"
+msgstr ""
+
+#: includes/import/class-manager.php:570
+msgid "Deactivated on"
+msgstr ""
+
+#: includes/import/class-manager.php:571
+msgid "Gift message"
+msgstr ""
+
+#: includes/import/class-manager.php:572
+msgid "Store credit currency"
+msgstr ""
+
+#: includes/import/class-manager.php:573
+msgid "Pending points"
+msgstr ""
+
+#: includes/import/class-manager.php:574
+msgid "Full name"
+msgstr ""
+
+#: includes/import/class-manager.php:575
+#: templates/myaccount/rewards.php:143
+#: templates/myaccount/rewards.php:151
+msgid "Activity"
+msgstr ""
+
+#: includes/import/class-manager.php:591
+msgid "Unknown import source."
+msgstr ""
+
+#: includes/import/class-manager.php:594
+msgid "This import needs TB Loyalty & Rewards Pro. You can still import the same file with “CSV file (any app)” and map the columns yourself."
+msgstr ""
+
+#: includes/import/class-manager.php:620
+msgid "Upload a CSV file first."
+msgstr ""
+
+#: includes/import/class-manager.php:697
+msgid "Map the gift card code (or its ID / last characters)."
+msgstr ""
+
+#: includes/import/class-manager.php:700
+msgid "Map the gift card balance column."
+msgstr ""
+
+#: includes/import/class-manager.php:705
+msgid "Map the customer email (or customer ID) column."
+msgstr ""
+
+#: includes/import/class-manager.php:708
+msgid "Map the amount column."
+msgstr ""
+
+#: includes/import/class-manager.php:711
+msgid "Map at least one of: points balance, store credit balance or VIP tier."
+msgstr ""
+
+#. translators: %s field label
+#: includes/import/class-manager.php:785
+#, php-format
+msgid "%s is required."
+msgstr ""
+
+#: includes/import/class-manager.php:934
+msgid "The import source is no longer available (is Pro active?)."
+msgstr ""
+
+#. translators: %s: why the row was skipped, e.g. "Fraud risk"
+#: includes/import/class-manager.php:1001
+#, php-format
+msgid "Skipped: %s"
+msgstr ""
+
+#: includes/import/class-manager.php:1113
+msgid "VIP tier names were saved on each member."
+msgstr ""
+
+#: includes/import/class-manager.php:1138
+msgid "Import file is missing."
+msgstr ""
+
+#. translators: %s source app name
+#: includes/import/class-manager.php:1287
+#, php-format
+msgid "Balance imported from %s"
+msgstr ""
+
+#. translators: 1: card currency, 2: store currency
+#: includes/import/class-manager.php:1361
+#: includes/import/class-manager.php:2004
+#, php-format
+msgid "Card is in %1$s but the store sells in %2$s."
+msgstr ""
+
+#. translators: %s source app name
+#: includes/import/class-manager.php:1407
+#, php-format
+msgid "Store credit imported from %s"
+msgstr ""
+
+#. translators: 1: balance currency, 2: store currency
+#: includes/import/class-manager.php:1464
+#, php-format
+msgid "Balance is in %1$s but the store sells in %2$s."
+msgstr ""
+
+#: includes/import/class-manager.php:1476
+msgid "No valid customer email"
+msgstr ""
+
+#: includes/import/class-manager.php:1577
+msgid "Not at the source any more"
+msgstr ""
+
+#. translators: 1: source name, 2: run tag
+#: includes/import/class-manager.php:1658
+#, php-format
+msgid "Store credit set to the %1$s balance (run %2$s)"
+msgstr ""
+
+#. translators: %s run tag
+#: includes/import/class-manager.php:1675
+#, php-format
+msgid "Already set in run “%s”; its balance changed since. Run again with a new run tag."
+msgstr ""
+
+#. translators: 1: accounts set, 2: total at the source, 3: net change
+#: includes/import/class-manager.php:1717
+#, php-format
+msgid "%1$d accounts checked against %2$s of store credit at the source; net change %3$s."
+msgstr ""
+
+#. translators: 1: number of cards, 2: their value
+#: includes/import/class-manager.php:1725
+#, php-format
+msgid "%1$d cards worth %2$s have no customer and no full code, so they were not brought over. They are listed in the report."
+msgstr ""
+
+#: includes/import/class-manager.php:1824
+msgid "You are not allowed to download import reports."
+msgstr ""
+
+#: includes/import/class-manager.php:1830
+msgid "This report is no longer available."
+msgstr ""
+
+#: includes/import/class-manager.php:2029
+msgid "Balance re-synced from import"
+msgstr ""
+
+#: includes/import/class-manager.php:2042
+msgid "That code already exists here, so this card gets a new code."
+msgstr ""
+
+#: includes/import/class-xlsx-reader.php:117
+msgid "The Excel file could not be opened. Is it a valid .xlsx file?"
+msgstr ""
+
+#: includes/import/class-xlsx-reader.php:136
+#: includes/import/class-xlsx-reader.php:263
+msgid "This is not an Excel .xlsx workbook."
+msgstr ""
+
+#: includes/import/class-xlsx-reader.php:144
+#: includes/import/class-xlsx-reader.php:155
+msgid "Workbooks with macros can’t be imported. Save the file as a normal .xlsx workbook or as CSV."
+msgstr ""
+
+#: includes/import/class-xlsx-reader.php:147
+#: includes/import/class-xlsx-reader.php:187
+#: includes/import/class-xlsx-reader.php:316
+msgid "The Excel file is too large to import. Split it, or save the data sheet as CSV."
+msgstr ""
+
+#: includes/import/class-xlsx-reader.php:191
+#: includes/import/class-xlsx-reader.php:218
+msgid "The Excel file contains content that can’t be imported safely."
+msgstr ""
+
+#: includes/import/class-xlsx-reader.php:205
+#: includes/import/class-xlsx-reader.php:225
+#: includes/import/class-xlsx-reader.php:229
+msgid "The Excel file is incomplete."
+msgstr ""
+
+#: includes/import/class-xlsx-reader.php:580
+msgid "No sheet in this workbook has a header row with column names."
+msgstr ""
+
+#: includes/import/class-xlsx-reader.php:607
+msgid "Could not save the converted file."
+msgstr ""
+
+#: includes/import/sources/class-shopify-gift-cards-source.php:45
+msgid "Shopify gift cards"
+msgstr ""
+
+#: includes/import/sources/class-shopify-gift-cards-source.php:54
+msgid "In Shopify go to <strong>Products → Gift cards → Export</strong> and choose “All gift cards”. Shopify only exports the last 4 characters of each code, so every card gets a new code here with the same balance, expiry and owner. The old last 4 characters are kept so you can still look a card up."
+msgstr ""
+
+#: includes/rest/class-abstract-controller.php:221
+#: build/admin.js:10
+#: build/admin.js:15
+msgid "Add a note explaining the change. It is saved in the history."
+msgstr ""
+
+#: includes/rest/class-admin-controller.php:335
+msgid "Import not found."
+msgstr ""
+
+#: includes/rest/class-customers-controller.php:252
+#: includes/rest/class-gift-cards-controller.php:375
+#: build/admin.js:10
+#: build/admin.js:15
+msgid "Enter an amount to add, or a negative amount to remove."
+msgstr ""
+
+#: includes/rest/class-customers-controller.php:255
+msgid "That amount is too large."
+msgstr ""
+
+#: includes/rest/class-customers-controller.php:259
+#: includes/rest/class-gift-cards-controller.php:378
+msgid "A balance cannot go below zero. Remove at most the current balance."
+msgstr ""
+
+#: includes/rest/class-customers-controller.php:275
+#: includes/rest/class-gift-cards-controller.php:396
+msgid "The change could not be saved. Please try again."
+msgstr ""
+
+#: includes/rest/class-gift-cards-controller.php:288
+#: build/admin.js:11
+msgid "Enter a gift card amount greater than zero."
+msgstr ""
+
+#: includes/rest/class-gift-cards-controller.php:292
+msgid "Enter a valid recipient email address, or leave it empty."
+msgstr ""
+
+#: includes/rest/class-gift-cards-controller.php:347
+msgid "Enter the expiry date as YYYY-MM-DD, or leave it empty."
+msgstr ""
+
+#: includes/rest/class-gift-cards-controller.php:350
+msgid "The expiry date must be in the future."
+msgstr ""
+
+#: includes/rest/class-gift-cards-controller.php:381
+msgid "Gift card balances cannot be changed on this version."
+msgstr ""
+
+#: includes/rest/class-gift-cards-controller.php:444
+msgid "This gift card has no recipient email address."
+msgstr ""
+
+#: includes/rest/class-gift-cards-controller.php:447
+msgid "Gift card emails are not available."
+msgstr ""
+
+#. translators: %s: points, e.g. "120 points"
+#: templates/checkout/rewards-box.php:48
+#, php-format
+msgid "You’ll earn %s with this order."
+msgstr ""
+
+#. translators: 1: points, e.g. "500 points", 2: amount
+#: templates/checkout/rewards-box.php:65
+#, php-format
+msgid "%1$s applied: −%2$s"
+msgstr ""
+
+#: templates/checkout/rewards-box.php:68
+#: templates/checkout/rewards-box.php:119
+#: templates/checkout/rewards-box.php:152
+msgid "Remove"
+msgstr ""
+
+#. translators: 1: points, e.g. "1,200 points", 2: their value
+#: templates/checkout/rewards-box.php:74
+#, php-format
+msgid "You have %1$s (worth %2$s)."
+msgstr ""
+
+#: templates/checkout/rewards-box.php:80
+msgid "Points to use"
+msgstr ""
+
+#: templates/checkout/rewards-box.php:82
+msgid "Use points"
+msgstr ""
+
+#. translators: 1: points, e.g. "800 points", 2: amount
+#: templates/checkout/rewards-box.php:87
+#, php-format
+msgid "Up to %1$s (%2$s) can be used on this order."
+msgstr ""
+
+#. translators: %s: points, e.g. "500 points"
+#: templates/checkout/rewards-box.php:94
+#, php-format
+msgid "You can use your points once you have %s."
+msgstr ""
+
+#. translators: %s: amount
+#: templates/checkout/rewards-box.php:113
+#, php-format
+msgid "Store credit applied: −%s"
+msgstr ""
+
+#: templates/checkout/rewards-box.php:115
+msgid "Store credit will be used for this order."
+msgstr ""
+
+#. translators: %s: amount
+#: templates/checkout/rewards-box.php:125
+#, php-format
+msgid "You have %s in store credit."
+msgstr ""
+
+#: templates/checkout/rewards-box.php:128
+msgid "Use my store credit"
+msgstr ""
+
+#. translators: 1: masked gift card code, 2: amount
+#: templates/checkout/rewards-box.php:144
+#, php-format
+msgid "Gift card %1$s: −%2$s"
+msgstr ""
+
+#. translators: %s: masked gift card code
+#: templates/checkout/rewards-box.php:147
+#, php-format
+msgid "Gift card %s: not needed for this total"
+msgstr ""
+
+#: templates/checkout/rewards-box.php:162
+#: templates/emails/gift-card-received.php:54
+#: templates/shortcodes/gift-card-balance.php:22
+msgid "Gift card code"
+msgstr ""
+
+#: templates/checkout/rewards-box.php:164
+msgid "Apply gift card"
+msgstr ""
+
+#. translators: %s: login URL
+#: templates/checkout/rewards-box.php:176
+#, php-format
+msgid "<a href=\"%s\">Log in</a> to use your points and store credit."
+msgstr ""
+
+#. translators: %s: first name
+#: templates/emails/gift-card-received.php:27
+#: templates/emails/points-earned.php:29
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#: templates/emails/gift-card-received.php:29
+#: templates/emails/points-earned.php:31
+msgid "Hi,"
+msgstr ""
+
+#. translators: 1: sender name, 2: amount, 3: store name
+#: templates/emails/gift-card-received.php:37
+#: templates/emails/plain/gift-card-received.php:28
+#, php-format
+msgid "%1$s sent you a %2$s gift card for %3$s."
+msgstr ""
+
+#. translators: 1: amount, 2: store name
+#: templates/emails/gift-card-received.php:40
+#: templates/emails/plain/gift-card-received.php:31
+#, php-format
+msgid "Here is your %1$s gift card for %2$s."
+msgstr ""
+
+#. translators: %s: amount
+#: templates/emails/gift-card-received.php:59
+#, php-format
+msgid "Value: %s"
+msgstr ""
+
+#. translators: %s: date
+#: templates/emails/gift-card-received.php:63
+#: templates/emails/plain/gift-card-received.php:40
+#, php-format
+msgid "Valid until %s"
+msgstr ""
+
+#: templates/emails/gift-card-received.php:72
+msgid "Start shopping"
+msgstr ""
+
+#. translators: %s: code
+#: templates/emails/plain/gift-card-received.php:37
+#, php-format
+msgid "Gift card code: %s"
+msgstr ""
+
+#. translators: 1: points earned, 2: why
+#: templates/emails/plain/points-earned.php:26
+#: templates/emails/points-earned.php:38
+#, php-format
+msgid "You just earned %1$s %2$s."
+msgstr ""
+
+#. translators: %s: points balance
+#: templates/emails/plain/points-earned.php:28
+#: templates/emails/points-earned.php:44
+#, php-format
+msgid "Your balance is now %s."
+msgstr ""
+
+#: templates/emails/points-earned.php:48
+msgid "See your rewards"
+msgstr ""
+
+#. translators: 1: points for the friend, 2: points for the customer
+#: templates/myaccount/rewards.php:76
+#, php-format
+msgid "Share your link. Your friend gets %1$s and you get %2$s when they place their first order."
+msgstr ""
+
+#. translators: %s: points for the customer
+#: templates/myaccount/rewards.php:79
+#, php-format
+msgid "Share your link. You get %s when a friend places their first order."
+msgstr ""
+
+#: templates/myaccount/rewards.php:84
+#: templates/widget/panel.php:171
+msgid "Your referral link"
+msgstr ""
+
+#: templates/myaccount/rewards.php:91
+msgid "Your birthday"
+msgstr ""
+
+#. translators: %s: date
+#: templates/myaccount/rewards.php:97
+#, php-format
+msgid "We’ll celebrate on %s."
+msgstr ""
+
+#. translators: %s: date
+#: templates/myaccount/rewards.php:97
+msgctxt "birthday date format"
+msgid "F j"
+msgstr ""
+
+#: templates/myaccount/rewards.php:104
+msgid "Tell us your birthday and get bonus points every year."
+msgstr ""
+
+#: templates/myaccount/rewards.php:107
+msgid "Save birthday"
+msgstr ""
+
+#: templates/myaccount/rewards.php:117
+#: templates/myaccount/rewards.php:127
+#: build/admin.js:12
+msgid "Code"
+msgstr ""
+
+#: templates/myaccount/rewards.php:130
+#: build/admin.js:13
+msgid "Never"
+msgstr ""
+
+#: templates/myaccount/rewards.php:137
+#: build/admin.js:11
+#: build/admin.js:16
+msgid "History"
+msgstr ""
+
+#: templates/myaccount/rewards.php:144
+#: templates/myaccount/rewards.php:152
+#: build/admin.js:3
+msgid "Change"
+msgstr ""
+
+#: templates/myaccount/rewards.php:169
+msgid "No activity yet."
+msgstr ""
+
+#: templates/shortcodes/gift-card-balance.php:24
+msgid "Check balance"
+msgstr ""
+
+#. translators: %s: balance
+#: templates/shortcodes/gift-card-balance.php:34
+#, php-format
+msgid "Balance: %s"
+msgstr ""
+
+#. translators: %s: date
+#: templates/shortcodes/gift-card-balance.php:40
+#, php-format
+msgid "valid until %s"
+msgstr ""
+
+#: templates/single-product/gift-card-fields.php:20
+msgid "Who is this gift card for?"
+msgstr ""
+
+#: templates/single-product/gift-card-fields.php:21
+msgid "Leave the email empty to receive the gift card yourself."
+msgstr ""
+
+#: templates/single-product/gift-card-fields.php:23
+#: templates/single-product/gift-card-fields.php:27
+#: templates/single-product/gift-card-fields.php:31
+msgid "(optional)"
+msgstr ""
+
+#: templates/single-product/gift-card-fields.php:35
+msgid "(optional, sends right away if empty)"
+msgstr ""
+
+#: templates/widget/panel.php:21
+#: build/admin.js:1
+#: build/admin.js:41
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: templates/widget/panel.php:43
+msgid "Close"
+msgstr ""
+
+#: templates/widget/panel.php:51
+#: build/admin.js:24
+msgid "Join now"
+msgstr ""
+
+#: templates/widget/panel.php:53
+msgid "Already a member?"
+msgstr ""
+
+#: templates/widget/panel.php:54
+msgid "Sign in"
+msgstr ""
+
+#: templates/widget/panel.php:80
+#: build/admin.js:24
+msgid "Ways to redeem"
+msgstr ""
+
+#: templates/widget/panel.php:154
+msgid "Give your friends a reward and get one when they place their first order."
+msgstr ""
+
+#: templates/widget/panel.php:158
+msgid "You get"
+msgstr ""
+
+#: templates/widget/panel.php:164
+msgid "They get"
+msgstr ""
+
+#: templates/widget/panel.php:169
+msgid "Join now to get your personal referral link."
+msgstr ""
+
+#: templates/widget/panel.php:180
+msgid "VIP tiers"
+msgstr ""
+
+#: templates/widget/panel.php:217
+msgid "See your rewards history"
+msgstr ""
+
+#: thought-bulb-loyalty-rewards.php:54
+msgid "Thought Bulb Loyalty & Rewards requires WooCommerce to be installed and active."
+msgstr ""
+
+#: build/admin.js:1
+#: build/admin.js:25
+msgid "Earning points"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Customers earn points on what they spend, plus optional bonuses for creating an account, writing a review and on their birthday. Points are added when the order reaches the status you choose and taken back if it is refunded or cancelled."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Set the rate under <strong>Settings → Earning points</strong>. Points are counted on the items after discounts, without tax, shipping, gift card products or the part paid with points, and rounded down. Example: at 1 point per $1, a $54.90 basket earns 54 points."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>When points are added.</strong> “Completed” is the safest choice: points arrive once you have shipped. “Processing” gives them as soon as the order is paid."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Refunds and cancellations.</strong> Points earned on an order are taken back if it is refunded or cancelled, and points or store credit spent on it are given back."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Guests.</strong> Guest orders earn too. The points wait under the order email and are linked to the customer when they create an account with that email."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Bonuses.</strong> Sign-up, review and birthday bonuses are each given once (the birthday bonus once a year). Set any of them to 0 to turn it off."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Every change is written to the customer’s history with the reason and the order, so you can always explain a balance. Customers get an email when they earn points."
+msgstr ""
+
+#: build/admin.js:1
+#: build/admin.js:28
+msgid "Spending rewards at checkout"
+msgstr ""
+
+#: build/admin.js:1
+msgid "In the cart and at checkout, customers can turn points into a discount, pay with store credit, and enter gift card codes. You choose the points value, a minimum, and how much of an order points may cover."
+msgstr ""
+
+#: build/admin.js:1
+msgid "A rewards box appears in the cart and at checkout (classic and block checkout) for logged-in customers with a balance, and for anyone with a gift card code. What they use is shown as a discount line on the order and recorded in their history."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Setting"
+msgstr ""
+
+#: build/admin.js:1
+msgid "What it does"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Points needed for $1 off"
+msgstr ""
+
+#: build/admin.js:1
+msgid "The value of points. 100 means 100 points = $1 off (in your store currency)."
+msgstr ""
+
+#: build/admin.js:1
+#: build/admin.js:29
+msgid "Minimum points to redeem"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Customers need at least this many points before they can use them."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Maximum share of the order"
+msgstr ""
+
+#: build/admin.js:1
+msgid "The most points can pay for, as a percentage of the items total. Store credit and gift cards can pay for the rest."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Your earning and spending rates together decide how generous the program is. 1 point per $1 and 100 points per $1 off gives about 1% back."
+msgstr ""
+
+#: build/admin.js:1
+#: build/admin.js:27
+msgid "Referrals"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Each customer gets a personal referral link in My Account. When a new customer arrives through it and their first order reaches the earning status (completed by default), the referrer and optionally the friend get points."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Turn referrals on and set the points under <strong>Settings → Referrals</strong>."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Customers copy their link from the <strong>Rewards</strong> page in My Account and share it."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Points are given only for a new customer’s first order, never for someone referring themselves, and are taken back if that order is cancelled or refunded."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Customers who had a referral code in their old program keep the same code."
+msgstr ""
+
+#: build/admin.js:1
+#: build/admin.js:19
+msgid "Social actions"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Give points for following your store on Instagram, X, Facebook, TikTok, YouTube, LinkedIn or Pinterest, and for sharing your store or a product on X, Facebook, LinkedIn or WhatsApp. Customers click the button in the rewards panel, the network opens in a new tab and the points are added."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Add actions under <strong>Settings → Social actions</strong>. For a follow action, choose the network, paste the full link to your profile (starting with https://) and set the points. For a share action, choose the network, whether customers share your store or the product they are looking at, the points, and how often it pays."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>It works on trust.</strong> Social networks don’t tell stores who followed or shared, so no loyalty app can check it. Points are added when the customer clicks through, the same way Shopify loyalty apps do it. Keep the points modest."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Limits.</strong> Each follow action pays once per customer, ever. A share action pays up to the number of times you set per day, week, month or in total. Clicking again after that still opens the network, without points."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Members only.</strong> Guests see the actions and are asked to join or sign in first. Customers can also only claim a limited number of actions in a few minutes, to stop scripted abuse."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>History.</strong> The points show in the customer’s history as “Followed us on Instagram” or “Shared our store on Facebook”. No email is sent for them."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Switching off.</strong> Set the points to 0, remove the row, or turn off earning."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Sell gift cards as products, create them by hand, and manage every card under Gift cards: search by code or email, see its history, change its balance, or disable it."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Selling gift cards"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Create a simple or variable product and tick <strong>Gift card</strong> next to Virtual. The price is the card’s value; use variations for several amounts."
+msgstr ""
+
+#: build/admin.js:1
+msgid "On the product page, buyers can enter a recipient name, email, message and an optional delivery date."
+msgstr ""
+
+#: build/admin.js:1
+msgid "When the order is paid, a card with a new code is created and emailed to the recipient (on the delivery date, if one was chosen). The codes also appear on the order. If the order is refunded or cancelled, unused cards from it are disabled."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Managing cards"
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Create gift card</strong> issues a card by hand, for example as a goodwill gesture."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Adjust balance</strong> adds or removes value with a note. The change is saved in the card’s history with your name."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Disable</strong> stops a card from being used at checkout without losing its balance. Enable it again at any time."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Code prefix, code length and an optional expiry are under <strong>Settings → Gift cards</strong>."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Gift card expiry is restricted or not allowed in some places (for example several US states, and some countries require cards to stay valid for years). Leave expiry at 0 unless you know it is allowed where you sell."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Customers and balances"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Find any customer by email, name or tier, see their points, store credit and full history, and add or remove points or credit with a note. Export all balances as CSV."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Waiting to sign up</strong> means the balance belongs to an email that has no account in your store yet (usually from an import or a guest order). It is linked automatically when they register or log in."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Click a customer to see every change with its reason, order and who made it. Order links open the order."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Use <strong>Adjust balance</strong> for goodwill points, corrections or store credit refunds. A note is required and the change is recorded with your name. Balances cannot go below zero."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Export balances (CSV)</strong> downloads every customer’s balances in a file you can import again with “CSV file (any app)”."
+msgstr ""
+
+#: build/admin.js:1
+msgid "The Rewards page in My Account"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Customers see their points and what they are worth, store credit, gift cards, history and referral link on a Rewards page in My Account. Turn it off under Settings if you prefer."
+msgstr ""
+
+#: build/admin.js:1
+msgid "The page uses your theme’s My Account styles. Customers can also add their birthday there to receive the birthday bonus."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Shortcodes: <code>[tblr_rewards]</code> shows the logged-in customer’s rewards summary on any page, and <code>[tblr_gift_card_balance]</code> adds a form where anyone can check a gift card’s balance."
+msgstr ""
+
+#: build/admin.js:1
+msgid "If the Rewards page shows “Page not found”, go to <strong>Settings → Permalinks</strong> and click Save once to refresh your links."
+msgstr ""
+
+#: build/admin.js:1
+msgid "The rewards launcher"
+msgstr ""
+
+#: build/admin.js:1
+msgid "A floating Rewards button on your storefront opens a panel with the customer’s points, ways to earn and redeem, the referral link and, with Pro, VIP tiers. Guests are invited to join or sign in."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Turn it on and style it under <strong>Settings → Rewards launcher</strong>. The live preview shows the button and the panel as you change them."
+msgstr ""
+
+#: build/admin.js:1
+#: build/admin.js:24
+msgid "Show on"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Every page, or every page except the cart and checkout so nothing distracts from paying."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Button text, style and icon"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Icon and text, icon only or text only, with one of eight icons."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Colours"
+msgstr ""
+
+#: build/admin.js:1
+msgid "The button background and text, and the panel accent used for buttons and tabs. You get a warning if the button text is hard to read (WCAG AA contrast below 4.5:1). Text on the accent colour is black or white automatically."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Position and distances"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Bottom left or right, with separate distances for phones, for example to clear a chat button or a cookie bar."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>What customers see.</strong> Signed-in customers see their points and what they are worth, store credit, progress to their next reward, their referral link and the social actions with buttons. Ways to earn and redeem are built from your settings, so they are always up to date."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Works with page caching.</strong> The panel is the same for everyone; the customer’s own details are loaded after they open it."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Accessible.</strong> The panel opens as a dialog, keeps keyboard focus inside, closes with Esc and returns focus to the button. On phones it opens as a full-width sheet."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>On a page.</strong> Add the <code>[tblr_rewards_panel]</code> shortcode to any page (for example a “Rewards” page) to show the same panel inline."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Moving your rewards from Shopify"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Export from your Shopify app, upload the CSV here, check the columns, do a dry run, then import. Do it once to test, and again on the day you switch so balances are up to date. Re-running never double-counts."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Your customers earned their points, store credit and gift cards on Shopify. Bringing them along keeps their trust when you switch platforms."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Move customers first.</strong> Import your customers into WooCommerce with your store migration tool. Balances are matched by email, then by Shopify customer ID if your tool saved it."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Test import.</strong> Export from each app, upload it under <strong>Import & Migrate</strong> and run a dry run. Check the totals against the app’s own dashboard."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Switch day.</strong> Turn off earning in the Shopify app, export again and import the new files. Balances that changed are updated; nothing is added twice."
+msgstr ""
+
+#: build/admin.js:1
+msgid "<strong>Gift cards.</strong> Import Shopify gift cards last. With Pro, tick “Email customers their new gift card code” so owners get their new codes automatically."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Customers who don’t have an account here yet keep their balance. It is linked to them automatically when they sign up or log in with the same email."
+msgstr ""
+
+#: build/admin.js:1
+msgid "App"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Where to export"
+msgstr ""
+
+#: build/admin.js:1
+msgid "What comes across"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Products → Gift cards → Export"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Balances, expiry, recipient. New codes (Shopify never exports full codes)."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Matrixify → Customers with Store Credits columns"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Store credit balances"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Customers → Filter and export → Download results"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Points, VIP tier, birthday, referral link"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Gift cards → Activity → Export"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Gift cards with their full codes; store credit wallets"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Analytics → Exports → Customers / Transactions"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Points, tier, birthday, referral link, full history"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Customers → Export all"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Points, tier, birthday"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Settings → CSV Imports → Export Customer Data"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Points, store credit, tier, birthday"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Their customer / rewards export"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Use “CSV file (any app)” and match the columns"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Why imported Shopify gift cards get new codes"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Shopify only ever shows the last 4 characters of a gift card code, in exports and in its API. We can move the balance but not the code, so each card gets a new code that you can email to its owner."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Shopify protects gift card codes: after a card is created, nobody (not even the store owner) can see the full code again. The export file has only the <strong>Last Characters</strong> column."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Each card is created here with the same balance, expiry date and owner, and a new code."
+msgstr ""
+
+#: build/admin.js:1
+msgid "The old last 4 characters are saved, so support can find a card when a customer asks about “my card ending in 7KQ2”."
+msgstr ""
+
+#: build/admin.js:1
+msgid "With Pro, tick <strong>Email customers their new gift card code</strong> to send each owner their new code in the background."
+msgstr ""
+
+#: build/admin.js:1
+msgid "If you have the full codes (for example from Rise.ai or your own records), use the CSV import or the Rise.ai import in Pro: those cards keep their codes."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Cards with the note “Rise.ai Store Credit” are store credit wallets, not gift cards. With Pro they are added to the customer’s store credit instead."
+msgstr ""
+
+#: build/admin.js:1
+msgid "If your new program values points differently, multiply imported points so customers keep the same money value. Example: Smile gave $1 per 100 points and you now give $1 per 50 points → use 0.5."
+msgstr ""
+
+#: build/admin.js:1
+msgid "Customers care about what their points are worth, not the number. Keep the value the same and nobody feels short-changed."
+msgstr ""
+
+#: build/admin.js:1
+msgid "What does this do?"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Read the full guide"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Got it"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Learn more"
+msgstr ""
+
+#: build/admin.js:1
+msgid "Dismiss"
+msgstr ""
+
+#: build/admin.js:2
+msgid "Earned on an order"
+msgstr ""
+
+#: build/admin.js:2
+msgid "Cashback on an order"
+msgstr ""
+
+#: build/admin.js:2
+msgid "Spent at checkout"
+msgstr ""
+
+#: build/admin.js:2
+msgid "Given back (order refunded or cancelled)"
+msgstr ""
+
+#: build/admin.js:2
+msgid "Removed (order refunded or cancelled)"
+msgstr ""
+
+#: build/admin.js:2
+msgid "Account sign-up bonus"
+msgstr ""
+
+#: build/admin.js:2
+msgid "Product review bonus"
+msgstr ""
+
+#: build/admin.js:2
+msgid "Referral reward"
+msgstr ""
+
+#: build/admin.js:2
+msgid "Manual adjustment"
+msgstr ""
+
+#: build/admin.js:2
+msgid "Imported balance"
+msgstr ""
+
+#: build/admin.js:2
+msgid "Points expired"
+msgstr ""
+
+#: build/admin.js:2
+msgid "Gift card issued"
+msgstr ""
+
+#: build/admin.js:2
+msgid "Gift card purchased"
+msgstr ""
+
+#. translators: 1: current page, 2: number of pages, 3: number of items
+#: build/admin.js:3
+#, js-format
+msgid "Page %1$d of %2$d (%3$s item)"
+msgid_plural "Page %1$d of %2$d (%3$s items)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin.js:3
+msgid "Previous"
+msgstr ""
+
+#: build/admin.js:3
+msgid "Next"
+msgstr ""
+
+#: build/admin.js:3
+msgid "No history yet."
+msgstr ""
+
+#: build/admin.js:3
+msgid "What happened"
+msgstr ""
+
+#: build/admin.js:3
+msgid "Balance after"
+msgstr ""
+
+#: build/admin.js:3
+msgid "By"
+msgstr ""
+
+#. translators: %s: date
+#: build/admin.js:4
+#, js-format
+msgid "Expires %s"
+msgstr ""
+
+#. translators: %s: order number
+#: build/admin.js:6
+#, js-format
+msgid "#%s (deleted)"
+msgstr ""
+
+#: build/admin.js:6
+msgid "System"
+msgstr ""
+
+#. translators: %s: email address
+#: build/admin.js:7
+#, js-format
+msgid "Setup tips go to %s."
+msgstr ""
+
+#: build/admin.js:7
+msgid "You will not get any more setup emails."
+msgstr ""
+
+#: build/admin.js:7
+msgid "Stop these emails"
+msgstr ""
+
+#: build/admin.js:7
+msgid "Get setup tips by email"
+msgstr ""
+
+#: build/admin.js:7
+msgid "A short guide to setting up earning and rewards, and a few tips as your program gets going. Switching from another app? We also explain how to export and when to re-sync. A handful of emails, no newsletter."
+msgstr ""
+
+#: build/admin.js:7
+msgid "Email address"
+msgstr ""
+
+#: build/admin.js:7
+msgid "Where are you starting from?"
+msgstr ""
+
+#: build/admin.js:7
+msgid "Starting a new rewards program"
+msgstr ""
+
+#: build/admin.js:7
+msgid "Moving from Shopify or another loyalty app"
+msgstr ""
+
+#: build/admin.js:7
+msgid "Yes, email me setup tips"
+msgstr ""
+
+#. translators: %s: host name of the email service, e.g. thoughtbulb.dev
+#: build/admin.js:8
+#, js-format
+msgid "If you subscribe, this email address, your site name, URL, country, language, plugin version and which setup steps you have finished are sent to Thought Bulb (%s), which uses Loops (loops.so) to send the emails. Customer data is never sent. Unsubscribe here or from any email."
+msgstr ""
+
+#: build/admin.js:8
+msgid "Privacy policy"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Thanks, you are subscribed."
+msgstr ""
+
+#: build/admin.js:8
+msgid "Subscribe"
+msgstr ""
+
+#: build/admin.js:8
+msgid "No problem. You can still find every guide under Help."
+msgstr ""
+
+#: build/admin.js:8
+msgid "No thanks"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Top customers by points earned in the last 30 days"
+msgstr ""
+
+#: build/admin.js:8
+#: build/admin.js:9
+msgid "Customer"
+msgstr ""
+
+#: build/admin.js:8
+msgid "No points earned in the last 30 days yet."
+msgstr ""
+
+#: build/admin.js:8
+msgid "Get started"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Set how customers earn and spend rewards, and they start earning on their next order. Already running a rewards program elsewhere? Import your customers’ points, store credit, VIP tiers and gift cards so nobody loses what they earned."
+msgstr ""
+
+#: build/admin.js:8
+msgid "Set up earning and rewards"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Import an existing program"
+msgstr ""
+
+#: build/admin.js:8
+msgid "What you owe customers"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Outstanding balances across the program. Store credit and gift cards are money your customers can spend."
+msgstr ""
+
+#: build/admin.js:8
+msgid "Members"
+msgstr ""
+
+#: build/admin.js:8
+#: build/admin.js:9
+#: build/admin.js:36
+msgid "Waiting to sign up"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Points outstanding"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Active gift cards"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Gift card balance"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Last 30 days"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Rewards earned and spent. Spent amounts are net of refunds; imports and manual adjustments are not counted as earned."
+msgstr ""
+
+#: build/admin.js:8
+msgid "Points redeemed"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Store credit used"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Gift card value used"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Gift card value issued"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Orders using rewards"
+msgstr ""
+
+#: build/admin.js:8
+msgid "Points earned by type:"
+msgstr ""
+
+#. translators: 1: reason, e.g. "Birthday bonus", 2: number of points
+#: build/admin.js:9
+#, js-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: build/admin.js:9
+msgid "Top customers"
+msgstr ""
+
+#: build/admin.js:9
+#: build/admin.js:36
+msgid "VIP tiers and points expiry"
+msgstr ""
+
+#: build/admin.js:9
+msgid "The Pro add-on can reward your best customers with automatic VIP tiers (discounts, free shipping, points multipliers) and bring lapsed customers back with points-expiry reminders."
+msgstr ""
+
+#: build/admin.js:9
+#: build/admin.js:41
+msgid "Customers"
+msgstr ""
+
+#: build/admin.js:9
+msgid "Everyone with a rewards balance, including imported customers who have not created an account yet (“Waiting to sign up”)."
+msgstr ""
+
+#: build/admin.js:9
+msgid "Search customers"
+msgstr ""
+
+#: build/admin.js:9
+msgid "Search by email, name or tier"
+msgstr ""
+
+#: build/admin.js:9
+msgid "Export balances (CSV)"
+msgstr ""
+
+#: build/admin.js:9
+msgid "Rewards customers"
+msgstr ""
+
+#: build/admin.js:9
+msgid "Account"
+msgstr ""
+
+#: build/admin.js:9
+#: build/admin.js:11
+msgid "Tier"
+msgstr ""
+
+#: build/admin.js:9
+msgid "Last activity"
+msgstr ""
+
+#: build/admin.js:9
+msgid "No customers match your search."
+msgstr ""
+
+#: build/admin.js:9
+msgid "No rewards customers yet. They appear here when they earn points or when you import balances."
+msgstr ""
+
+#: build/admin.js:9
+msgid "Customers pages"
+msgstr ""
+
+#. translators: %s: new balance
+#: build/admin.js:10
+#: build/admin.js:15
+#, js-format
+msgid "Saved. New balance: %s."
+msgstr ""
+
+#: build/admin.js:10
+#: build/admin.js:15
+msgid "Amount to add (negative to remove)"
+msgstr ""
+
+#: build/admin.js:10
+#: build/admin.js:15
+msgid "Note (required)"
+msgstr ""
+
+#: build/admin.js:10
+msgid "For example: “Goodwill for late delivery”."
+msgstr ""
+
+#: build/admin.js:10
+#: build/admin.js:15
+msgid "A balance cannot go below zero."
+msgstr ""
+
+#. translators: 1: current balance, 2: balance after the change
+#: build/admin.js:11
+#: build/admin.js:16
+#, js-format
+msgid "Balance goes from %1$s to %2$s."
+msgstr ""
+
+#: build/admin.js:11
+#: build/admin.js:16
+msgid "Save adjustment"
+msgstr ""
+
+#: build/admin.js:11
+msgid "All customers"
+msgstr ""
+
+#: build/admin.js:11
+msgid "Points earned all time"
+msgstr ""
+
+#: build/admin.js:11
+msgid "WordPress account"
+msgstr ""
+
+#: build/admin.js:11
+msgid "Waiting to sign up. The balance is linked automatically when they register or log in with this email."
+msgstr ""
+
+#: build/admin.js:11
+msgid "Member since"
+msgstr ""
+
+#: build/admin.js:11
+#: build/admin.js:14
+msgid "Adjust balance"
+msgstr ""
+
+#: build/admin.js:11
+msgid "Add or remove points or store credit. The change and your note are saved in the history with your name."
+msgstr ""
+
+#: build/admin.js:11
+msgid "Show"
+msgstr ""
+
+#: build/admin.js:11
+msgid "Points and store credit"
+msgstr ""
+
+#: build/admin.js:11
+msgid "Points only"
+msgstr ""
+
+#: build/admin.js:11
+msgid "Store credit only"
+msgstr ""
+
+#: build/admin.js:11
+msgid "Balance history"
+msgstr ""
+
+#: build/admin.js:11
+#: build/admin.js:16
+msgid "History pages"
+msgstr ""
+
+#: build/admin.js:11
+msgid "Create a gift card"
+msgstr ""
+
+#. translators: %s: currency code
+#: build/admin.js:12
+#, js-format
+msgid "Amount (%s)"
+msgstr ""
+
+#: build/admin.js:12
+msgid "Recipient email (optional)"
+msgstr ""
+
+#: build/admin.js:12
+msgid "Links the card to this customer. Leave empty to hand the code out yourself."
+msgstr ""
+
+#: build/admin.js:12
+msgid "Message (optional)"
+msgstr ""
+
+#: build/admin.js:12
+msgid "Expiry date (optional)"
+msgstr ""
+
+#: build/admin.js:12
+msgid "Leave empty to use the default from Settings. Expiry is restricted or not allowed in some places."
+msgstr ""
+
+#: build/admin.js:12
+msgid "Email the code to the recipient now"
+msgstr ""
+
+#: build/admin.js:12
+msgid "Create gift card"
+msgstr ""
+
+#: build/admin.js:12
+msgid "Cancel"
+msgstr ""
+
+#: build/admin.js:12
+msgid "All"
+msgstr ""
+
+#: build/admin.js:12
+msgid "Every gift card: sold in your store, created here, or imported. Search by code, the last characters of an old Shopify code, or email."
+msgstr ""
+
+#: build/admin.js:12
+msgid "Search gift cards"
+msgstr ""
+
+#: build/admin.js:12
+msgid "Code, last characters or email"
+msgstr ""
+
+#: build/admin.js:12
+#: build/admin.js:13
+msgid "Recipient"
+msgstr ""
+
+#: build/admin.js:12
+#: build/admin.js:13
+msgid "Original value"
+msgstr ""
+
+#: build/admin.js:12
+#: build/admin.js:13
+msgid "Created"
+msgstr ""
+
+#: build/admin.js:12
+msgid "No gift cards match."
+msgstr ""
+
+#: build/admin.js:12
+msgid "No gift cards yet. Sell them as products, create one here, or import them."
+msgstr ""
+
+#. translators: %s: last characters of the old code
+#: build/admin.js:13
+#, js-format
+msgid "Old code ending %s"
+msgstr ""
+
+#: build/admin.js:13
+msgid "Gift card pages"
+msgstr ""
+
+#: build/admin.js:13
+msgid "Gift card created and the code was sent to the recipient."
+msgstr ""
+
+#: build/admin.js:13
+msgid "Gift card created."
+msgstr ""
+
+#: build/admin.js:13
+msgid "All gift cards"
+msgstr ""
+
+#: build/admin.js:13
+msgid "Old code ended in"
+msgstr ""
+
+#: build/admin.js:13
+msgid "Code emailed"
+msgstr ""
+
+#: build/admin.js:13
+msgid "Gift card disabled. It cannot be used at checkout until you enable it again."
+msgstr ""
+
+#: build/admin.js:13
+msgid "Gift card enabled."
+msgstr ""
+
+#: build/admin.js:13
+msgid "Enable gift card"
+msgstr ""
+
+#: build/admin.js:13
+msgid "Disable gift card"
+msgstr ""
+
+#. translators: %s: email address
+#: build/admin.js:14
+#, js-format
+msgid "The code was sent to %s."
+msgstr ""
+
+#: build/admin.js:14
+msgid "Email code to recipient"
+msgstr ""
+
+#: build/admin.js:14
+msgid "Add or remove value. The change and your note are saved in the history with your name."
+msgstr ""
+
+#: build/admin.js:16
+msgid "Gift card history"
+msgstr ""
+
+#: build/admin.js:16
+msgid "per day"
+msgstr ""
+
+#: build/admin.js:16
+msgid "per week"
+msgstr ""
+
+#: build/admin.js:16
+msgid "per month"
+msgstr ""
+
+#: build/admin.js:16
+msgid "in total"
+msgstr ""
+
+#. translators: 1: social network, 2: points
+#: build/admin.js:17
+#, js-format
+msgid "Follow us on %1$s (%2$s)"
+msgstr ""
+
+#. translators: 1: social network, 2: points, 3: how often, e.g. "up to 3 times per day"
+#: build/admin.js:18
+#, js-format
+msgid "Share on %1$s (%2$s, %3$s)"
+msgstr ""
+
+#. translators: 1: number of times, 2: "per day", "per week", "per month" or "in total"
+#: build/admin.js:19
+#, js-format
+msgid "up to %1$s time %2$s"
+msgid_plural "up to %1$s times %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin.js:19
+msgid "Give points for following your store or sharing it. Customers click the button in the rewards panel, the network opens in a new tab and the points are added."
+msgstr ""
+
+#: build/admin.js:19
+msgid "Earning is switched off above, so social actions are hidden from customers."
+msgstr ""
+
+#: build/admin.js:19
+msgid "Networks don’t let stores check whether someone really followed or shared, so this works on trust, like other loyalty apps. Each follow pays once per customer, and each share as often as the limit you set. Set points to 0 to switch an action off."
+msgstr ""
+
+#: build/admin.js:19
+msgid "Follow us"
+msgstr ""
+
+#: build/admin.js:19
+msgid "No follow actions yet."
+msgstr ""
+
+#: build/admin.js:19
+#: build/admin.js:20
+msgid "Network"
+msgstr ""
+
+#: build/admin.js:19
+msgid "Profile link"
+msgstr ""
+
+#: build/admin.js:19
+msgid "Enter the full address, starting with https://"
+msgstr ""
+
+#. translators: %s: social network
+#: build/admin.js:20
+#: build/admin.js:21
+#, js-format
+msgid "Remove %s"
+msgstr ""
+
+#: build/admin.js:20
+msgid "Add a follow action"
+msgstr ""
+
+#: build/admin.js:20
+msgid "No share actions yet."
+msgstr ""
+
+#: build/admin.js:20
+msgid "What is shared"
+msgstr ""
+
+#: build/admin.js:20
+msgid "Your store"
+msgstr ""
+
+#: build/admin.js:20
+msgid "The product being viewed"
+msgstr ""
+
+#: build/admin.js:20
+msgid "Up to (times)"
+msgstr ""
+
+#: build/admin.js:20
+msgid "Limit period"
+msgstr ""
+
+#: build/admin.js:21
+msgid "Add a share action"
+msgstr ""
+
+#. translators: %s: list of actions
+#: build/admin.js:22
+#, js-format
+msgid "Customers see: %s."
+msgstr ""
+
+#: build/admin.js:22
+msgid "Gift"
+msgstr ""
+
+#: build/admin.js:22
+msgid "Star"
+msgstr ""
+
+#: build/admin.js:22
+msgid "Trophy"
+msgstr ""
+
+#: build/admin.js:22
+msgid "Crown"
+msgstr ""
+
+#: build/admin.js:22
+msgid "Heart"
+msgstr ""
+
+#: build/admin.js:22
+msgid "Coin"
+msgstr ""
+
+#: build/admin.js:22
+msgid "Tag"
+msgstr ""
+
+#: build/admin.js:22
+msgid "Sparkle"
+msgstr ""
+
+#. translators: %s: setting name, e.g. "Launcher background"
+#: build/admin.js:23
+#, js-format
+msgid "Pick a colour: %s"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Desktop"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Phone"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Rewards launcher"
+msgstr ""
+
+#: build/admin.js:24
+msgid "A floating Rewards button on your store. It opens a panel with the customer’s points, ways to earn and redeem, their referral link and, with Pro, VIP tiers. Put the same panel on any page with the [tblr_rewards_panel] shortcode."
+msgstr ""
+
+#: build/admin.js:24
+msgid "Show the rewards launcher on the storefront"
+msgstr ""
+
+#: build/admin.js:24
+msgid "All pages"
+msgstr ""
+
+#: build/admin.js:24
+msgid "All pages except cart and checkout"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Button text"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Program name"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Shown at the top of the panel. Empty uses your site name."
+msgstr ""
+
+#: build/admin.js:24
+msgid "Text above the program name"
+msgstr ""
+
+#: build/admin.js:24
+msgid "For example “Welcome to”. Empty uses the button text."
+msgstr ""
+
+#: build/admin.js:24
+msgid "Text for visitors who are not signed in"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Shown above the Join now button. Empty uses the default for your program (points, cashback or store credit)."
+msgstr ""
+
+#: build/admin.js:24
+msgid "Ways to earn and redeem"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Two tabs: earn and redeem"
+msgstr ""
+
+#: build/admin.js:24
+msgid "One list with a heading"
+msgstr ""
+
+#: build/admin.js:24
+msgid "One list, ways to earn only"
+msgstr ""
+
+#: build/admin.js:24
+msgid "List heading"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Appearance"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Position"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Bottom right"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Bottom left"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Button style"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Icon and text"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Icon only"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Text only"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Size"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Small"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Medium"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Large"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Icon"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Button background"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Button text and icon"
+msgstr ""
+
+#: build/admin.js:24
+msgid "Panel accent (buttons, tabs)"
+msgstr ""
+
+#: build/admin.js:24
+msgid "“Join now” button (empty: default)"
+msgstr ""
+
+#. translators: %s: contrast ratio, e.g. 2.8
+#: build/admin.js:25
+#, js-format
+msgid "The button text and background have a contrast of %s:1, below the 4.5:1 that WCAG AA asks for. Some customers may not be able to read the button."
+msgstr ""
+
+#: build/admin.js:25
+msgid "Corner rounding"
+msgstr ""
+
+#: build/admin.js:25
+msgid "0 is square, the highest value makes a pill (or a circle for an icon-only button)."
+msgstr ""
+
+#: build/admin.js:25
+msgid "Shadow"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Distance from the bottom (px)"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Distance from the side (px)"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Phones: distance from the bottom (px)"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Phones: distance from the side (px)"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Live preview"
+msgstr ""
+
+#: build/admin.js:25
+msgid "Please fix the profile links under Social actions. Each one must be a full web address starting with https://."
+msgstr ""
+
+#: build/admin.js:25
+msgid "Settings saved. Some values were outside the allowed range and were changed to the nearest allowed value."
+msgstr ""
+
+#: build/admin.js:25
+msgid "Settings saved."
+msgstr ""
+
+#: build/admin.js:25
+msgid "How customers collect points. Points are added once an order reaches the status you choose, and taken back if it is refunded or cancelled."
+msgstr ""
+
+#: build/admin.js:25
+msgid "Customers earn points on orders"
+msgstr ""
+
+#. translators: %s: one unit of money, e.g. $1.00
+#: build/admin.js:26
+#, js-format
+msgid "Points per %s spent"
+msgstr ""
+
+#: build/admin.js:26
+msgid "Counted on the items after discounts, without tax, shipping, gift cards or the part paid with points. Decimals are allowed (for example 0.5)."
+msgstr ""
+
+#: build/admin.js:26
+msgid "Give rewards when the order is"
+msgstr ""
+
+#: build/admin.js:26
+msgid "Used for points on orders and referrals, and for cashback tiers with Pro."
+msgstr ""
+
+#: build/admin.js:26
+msgid "Completed (safest)"
+msgstr ""
+
+#: build/admin.js:26
+msgid "Processing (paid)"
+msgstr ""
+
+#. translators: 1: points, e.g. "1 point", 2: money, e.g. $1.00, 3: points earned on the example order, 4: example order total
+#: build/admin.js:27
+#, js-format
+msgid "Customers earn %1$s per %2$s spent. A %4$s order earns %3$s."
+msgstr ""
+
+#: build/admin.js:27
+msgid "Customers do not earn points on orders while the rate is 0."
+msgstr ""
+
+#: build/admin.js:27
+msgid "Bonus points"
+msgstr ""
+
+#: build/admin.js:27
+msgid "For creating an account"
+msgstr ""
+
+#: build/admin.js:27
+msgid "0 turns this off."
+msgstr ""
+
+#: build/admin.js:27
+msgid "For an approved product review"
+msgstr ""
+
+#: build/admin.js:27
+msgid "Once per product, for verified buyers. 0 turns this off."
+msgstr ""
+
+#: build/admin.js:27
+msgid "On their birthday"
+msgstr ""
+
+#: build/admin.js:27
+msgid "Customers add their birthday in My Account. Once a year. 0 turns this off."
+msgstr ""
+
+#: build/admin.js:27
+msgid "Cashback tiers"
+msgstr ""
+
+#: build/admin.js:27
+msgid "With the Pro add-on, orders over an amount you choose earn a fixed store credit or points reward, for example $5 on orders over $40."
+msgstr ""
+
+#: build/admin.js:27
+msgid "Customers share a personal link. When a new customer’s first order through it reaches the earning status above, both can get points."
+msgstr ""
+
+#: build/admin.js:27
+msgid "Turn on referrals"
+msgstr ""
+
+#: build/admin.js:27
+msgid "Points for the customer who referred"
+msgstr ""
+
+#: build/admin.js:27
+msgid "Points for the friend"
+msgstr ""
+
+#. translators: 1: points for the referrer, 2: points for the friend
+#: build/admin.js:28
+#, js-format
+msgid "When a referred friend’s first order qualifies, the referrer gets %1$s and the friend gets %2$s."
+msgstr ""
+
+#: build/admin.js:28
+msgid "What customers can use to pay in the cart and at checkout."
+msgstr ""
+
+#: build/admin.js:28
+msgid "Customers can spend points for a discount"
+msgstr ""
+
+#. translators: %s: one unit of money, e.g. $1.00
+#: build/admin.js:29
+#, js-format
+msgid "Points needed for %s off"
+msgstr ""
+
+#: build/admin.js:29
+msgid "0 means no minimum."
+msgstr ""
+
+#: build/admin.js:29
+msgid "Maximum share of the order paid with points (%)"
+msgstr ""
+
+#: build/admin.js:29
+msgid "Of the items total. 100 lets points cover the whole basket."
+msgstr ""
+
+#. translators: 1: points, e.g. "100 points", 2: money, e.g. $1.00
+#: build/admin.js:30
+#, js-format
+msgid "%1$s = %2$s off."
+msgstr ""
+
+#. translators: %s: points, e.g. "500 points"
+#: build/admin.js:31
+#, js-format
+msgid "Customers need at least %s to start redeeming."
+msgstr ""
+
+#. translators: %s: percentage
+#: build/admin.js:32
+#, js-format
+msgid "Points can pay for up to %s%% of the items."
+msgstr ""
+
+#. translators: %s: percentage, e.g. 1
+#: build/admin.js:33
+#, js-format
+msgid "With your earning rate, customers get about %s%% of what they spend back in rewards."
+msgstr ""
+
+#: build/admin.js:33
+msgid "Customers can pay with store credit"
+msgstr ""
+
+#: build/admin.js:33
+msgid "Customers can pay with gift cards"
+msgstr ""
+
+#: build/admin.js:33
+msgid "Adds a gift card field to the cart and checkout."
+msgstr ""
+
+#: build/admin.js:33
+msgid "How new gift card codes look, and whether they expire. Applies to cards sold in your store and cards you create by hand."
+msgstr ""
+
+#: build/admin.js:33
+msgid "Code prefix"
+msgstr ""
+
+#: build/admin.js:33
+msgid "Optional. Letters and numbers, up to 10."
+msgstr ""
+
+#: build/admin.js:33
+msgid "Code length (without prefix)"
+msgstr ""
+
+#: build/admin.js:33
+msgid "8 to 32 characters."
+msgstr ""
+
+#: build/admin.js:33
+msgid "Expire after (days)"
+msgstr ""
+
+#: build/admin.js:33
+msgid "0 means cards never expire."
+msgstr ""
+
+#. translators: %s: example gift card code
+#: build/admin.js:34
+#, js-format
+msgid "New codes look like %s."
+msgstr ""
+
+#. translators: %s: number of days
+#: build/admin.js:35
+#, js-format
+msgid "Cards expire %s days after they are issued."
+msgstr ""
+
+#: build/admin.js:35
+msgid "Cards never expire."
+msgstr ""
+
+#: build/admin.js:35
+msgid "Gift card expiry dates are restricted or not allowed in some places (for example in several US states, and in some countries cards must stay valid for years). Check the rules where you sell before setting one."
+msgstr ""
+
+#: build/admin.js:35
+msgid "Program name for points"
+msgstr ""
+
+#: build/admin.js:35
+msgid "What customers see, for example “star” and “stars”, or “coin” and “coins”."
+msgstr ""
+
+#: build/admin.js:35
+msgid "Singular"
+msgstr ""
+
+#: build/admin.js:35
+msgid "Plural"
+msgstr ""
+
+#. translators: 1: e.g. "1 point", 2: e.g. "250 points"
+#: build/admin.js:36
+#, js-format
+msgid "Customers see “%1$s” and “%2$s”."
+msgstr ""
+
+#: build/admin.js:36
+msgid "Customer account page"
+msgstr ""
+
+#: build/admin.js:36
+msgid "Show a Rewards page in My Account"
+msgstr ""
+
+#: build/admin.js:36
+msgid "Customers see their points, store credit, gift cards, history and referral link."
+msgstr ""
+
+#: build/admin.js:36
+msgid "The Pro add-on can move customers into VIP tiers automatically and expire unused points with a reminder email first."
+msgstr ""
+
+#: build/admin.js:36
+msgid "Data"
+msgstr ""
+
+#: build/admin.js:36
+msgid "Delete all rewards data when the plugin is deleted"
+msgstr ""
+
+#: build/admin.js:36
+msgid "Removes every balance, the history and all gift cards. Balances are value you owe customers, so leave this off unless you are sure."
+msgstr ""
+
+#: build/admin.js:36
+msgid "Save changes"
+msgstr ""
+
+#: build/admin.js:36
+msgid "Discard changes"
+msgstr ""
+
+#: build/admin.js:36
+msgid "You have unsaved changes."
+msgstr ""
+
+#: build/admin.js:36
+msgid "Customer balances"
+msgstr ""
+
+#: build/admin.js:36
+msgid "Points / credit history"
+msgstr ""
+
+#: build/admin.js:36
+msgid "Balances, history or gift cards"
+msgstr ""
+
+#: build/admin.js:36
+msgid "API connection: set up under Integrations"
+msgstr ""
+
+#: build/admin.js:36
+msgid "Need a new code"
+msgstr ""
+
+#: build/admin.js:36
+msgid "Gift card value"
+msgstr ""
+
+#: build/admin.js:36
+msgid "Balances re-synced"
+msgstr ""
+
+#: build/admin.js:36
+msgid "Store credit (Rise wallets)"
+msgstr ""
+
+#: build/admin.js:36
+msgid "Customers matched"
+msgstr ""
+
+#: build/admin.js:36
+msgid "New members"
+msgstr ""
+
+#: build/admin.js:36
+msgid "Transactions"
+msgstr ""
+
+#. translators: 1: rows, 2: unchanged, 3: duplicates, 4: skipped, 5: unmatched, 6: problems
+#: build/admin.js:37
+#, js-format
+msgid "%1$s rows read · %2$s unchanged · %3$s already imported · %4$s skipped · %5$s without a usable customer · %6$s problems"
+msgstr ""
+
+#. translators: %s: number of used-up cards or zero balances
+#: build/admin.js:38
+#, js-format
+msgid "%s used up (history only, nothing to import)"
+msgstr ""
+
+#: build/admin.js:38
+msgid "Group"
+msgstr ""
+
+#: build/admin.js:38
+msgid "Rows"
+msgstr ""
+
+#: build/admin.js:38
+msgid "Balance in file"
+msgstr ""
+
+#: build/admin.js:38
+msgid "Would import"
+msgstr ""
+
+#: build/admin.js:38
+msgid "Imported"
+msgstr ""
+
+#: build/admin.js:38
+msgid "Skipped"
+msgstr ""
+
+#: build/admin.js:38
+msgid "Used up (history only)"
+msgstr ""
+
+#: build/admin.js:38
+msgid "Liability taken on (store credit + gift cards)"
+msgstr ""
+
+#: build/admin.js:38
+msgid "VIP tiers found:"
+msgstr ""
+
+#: build/admin.js:38
+msgid "Rows with problems"
+msgstr ""
+
+#: build/admin.js:38
+msgid "1. Where are you moving from?"
+msgstr ""
+
+#: build/admin.js:38
+msgid "Customers keep their points, store credit, VIP tier and gift cards. Nothing is written until you have seen a dry run."
+msgstr ""
+
+#: build/admin.js:38
+msgid "Ready-made imports"
+msgstr ""
+
+#. translators: %s: list of app names
+#: build/admin.js:39
+#, js-format
+msgid "The Pro add-on reads these exports without column matching: %s. Any of them can also be imported here with “CSV file (any app)”."
+msgstr ""
+
+#. translators: %s app name
+#: build/admin.js:39
+#, js-format
+msgid "2. Import from %s"
+msgstr ""
+
+#. translators: %s file name
+#: build/admin.js:39
+#, js-format
+msgid "Replace %s"
+msgstr ""
+
+#: build/admin.js:39
+msgid "Upload export (CSV or Excel)"
+msgstr ""
+
+#: build/admin.js:39
+msgid "3. Check the columns"
+msgstr ""
+
+#. translators: 1: approx rows, 2: what the file holds
+#: build/admin.js:40
+#, js-format
+msgid "About %1$s rows of %2$s. We matched the columns we recognised; fix any that are wrong."
+msgstr ""
+
+#. translators: 1: sheet name, 2: all sheet names
+#: build/admin.js:41
+#, js-format
+msgid "Excel workbook: reading the “%1$s” sheet (sheets: %2$s)."
+msgstr ""
+
+#: build/admin.js:41
+msgid "Field"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Column in your file"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Example"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Customers who don’t have an account on this site yet"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Keep their balance; it is waiting for them when they sign up with the same email (recommended)"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Skip them"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Dry run (nothing is saved)"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Looks right, import now"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Importing…"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Dry run result"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Import finished"
+msgstr ""
+
+#: build/admin.js:41
+msgid "failed"
+msgstr ""
+
+#: build/admin.js:41
+msgid "This is what will be imported. Nothing has been saved yet."
+msgstr ""
+
+#: build/admin.js:41
+msgid "Safe to run again with a newer export at cutover: changed balances are updated and nothing is counted twice."
+msgstr ""
+
+#: build/admin.js:41
+msgid "Export"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Download every member’s balances as a CSV. The file can be imported again with “CSV file (any app)”."
+msgstr ""
+
+#: build/admin.js:41
+msgid "Download balances CSV"
+msgstr ""
+
+#: build/admin.js:41
+msgid "On this page"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Dashboard"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Import & Migrate"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Help"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Pro add-on"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Thought Bulb Loyalty & Rewards by"
+msgstr ""
+
+#: build/admin.js:41
+msgid "Support"
+msgstr ""
